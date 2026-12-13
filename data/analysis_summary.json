@@ -1,0 +1,6187 @@
+{
+  "corpus_totals": {
+    "total_scripts": 397,
+    "tjf_scripts": 109,
+    "plotcase_scripts": 288,
+    "plotcase_paper_series": 6,
+    "pixel_analyzed_images": 288,
+    "total_unique_packages": 243,
+    "total_unique_geoms": 131,
+    "total_hex_mentions": 3002,
+    "total_unique_hex": 2274
+  },
+  "platform_comparison": {
+    "顶刊美图社": {
+      "count": 109,
+      "avg_lines": 128.2,
+      "median_lines": 107.0,
+      "avg_pkgs": 4.72,
+      "avg_geoms": 2.17,
+      "avg_hex": 9.1,
+      "pct_manual_hex": 86.2,
+      "pct_composite": 67.9,
+      "pct_polar": 16.5,
+      "pct_grid_blank": 20.2,
+      "pct_ggrepel": 11.9,
+      "pct_clip_off": 8.3,
+      "pct_italic": 6.4,
+      "pct_new_scale": 5.5,
+      "pct_with_stats": 39.4,
+      "top_packages": [
+        [
+          "tidyverse",
+          73
+        ],
+        [
+          "patchwork",
+          31
+        ],
+        [
+          "ggplot2",
+          26
+        ],
+        [
+          "dplyr",
+          19
+        ],
+        [
+          "readxl",
+          19
+        ],
+        [
+          "RColorBrewer",
+          18
+        ],
+        [
+          "ComplexHeatmap",
+          15
+        ],
+        [
+          "circlize",
+          14
+        ],
+        [
+          "scales",
+          14
+        ],
+        [
+          "ggrepel",
+          13
+        ],
+        [
+          "cowplot",
+          12
+        ],
+        [
+          "viridis",
+          10
+        ],
+        [
+          "reshape2",
+          8
+        ],
+        [
+          "ggpubr",
+          8
+        ],
+        [
+          "grid",
+          8
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_classic",
+          35
+        ],
+        [
+          "theme_void",
+          22
+        ],
+        [
+          "theme_bw",
+          16
+        ],
+        [
+          "theme_minimal",
+          5
+        ],
+        [
+          "theme_no_axes",
+          2
+        ],
+        [
+          "theme_umap_arrows",
+          2
+        ],
+        [
+          "theme_ridges",
+          1
+        ],
+        [
+          "theme_sankey",
+          1
+        ]
+      ],
+      "top_journals": [
+        [
+          "Nature (Main)",
+          62
+        ],
+        [
+          "Cell (Main)",
+          19
+        ],
+        [
+          "Science (Main)",
+          10
+        ],
+        [
+          "Nature Communications",
+          7
+        ],
+        [
+          "Other / Unspecified",
+          5
+        ],
+        [
+          "Nature Medicine",
+          3
+        ],
+        [
+          "Cancer Cell",
+          2
+        ],
+        [
+          "Science Advances",
+          1
+        ]
+      ]
+    },
+    "PlotCase": {
+      "count": 288,
+      "avg_lines": 66.9,
+      "median_lines": 58.0,
+      "avg_pkgs": 4.14,
+      "avg_geoms": 2.6,
+      "avg_hex": 7.0,
+      "pct_manual_hex": 84.0,
+      "pct_composite": 72.2,
+      "pct_polar": 16.3,
+      "pct_grid_blank": 13.5,
+      "pct_ggrepel": 6.2,
+      "pct_clip_off": 34.0,
+      "pct_italic": 5.9,
+      "pct_new_scale": 8.7,
+      "pct_with_stats": 31.6,
+      "top_packages": [
+        [
+          "tidyverse",
+          222
+        ],
+        [
+          "grid",
+          61
+        ],
+        [
+          "ggplot2",
+          51
+        ],
+        [
+          "ggtext",
+          47
+        ],
+        [
+          "patchwork",
+          47
+        ],
+        [
+          "dplyr",
+          41
+        ],
+        [
+          "RColorBrewer",
+          38
+        ],
+        [
+          "readxl",
+          37
+        ],
+        [
+          "scales",
+          27
+        ],
+        [
+          "ggnewscale",
+          26
+        ],
+        [
+          "ggpubr",
+          21
+        ],
+        [
+          "legendry",
+          20
+        ],
+        [
+          "magrittr",
+          20
+        ],
+        [
+          "cowplot",
+          20
+        ],
+        [
+          "circlize",
+          20
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_void",
+          92
+        ],
+        [
+          "theme_classic",
+          43
+        ],
+        [
+          "theme_test",
+          35
+        ],
+        [
+          "theme_bw",
+          19
+        ],
+        [
+          "theme_minimal",
+          10
+        ],
+        [
+          "theme_prism",
+          4
+        ],
+        [
+          "theme_graph",
+          3
+        ],
+        [
+          "theme_tree",
+          2
+        ]
+      ],
+      "top_journals": [
+        [
+          "Other / Unspecified",
+          205
+        ],
+        [
+          "Nature Communications",
+          47
+        ],
+        [
+          "Nature (Main)",
+          14
+        ],
+        [
+          "Cell (Main)",
+          11
+        ],
+        [
+          "Nature Genetics",
+          3
+        ],
+        [
+          "Nature Immunology",
+          2
+        ],
+        [
+          "Nature Microbiology",
+          1
+        ],
+        [
+          "Nature Medicine",
+          1
+        ],
+        [
+          "PNAS / Microbiome / Genome",
+          1
+        ],
+        [
+          "Immunity",
+          1
+        ],
+        [
+          "NEJM / Lancet / JAMA / BMJ",
+          1
+        ],
+        [
+          "Science Advances",
+          1
+        ]
+      ]
+    }
+  },
+  "categories": {
+    "环状多轨与系统发育树": {
+      "total": 56,
+      "tjf": 15,
+      "plotcase": 41,
+      "pct": 14.1,
+      "avg_lines": 89.1,
+      "avg_geoms": 2.04,
+      "avg_channels": 2.09,
+      "avg_hex_when_used": 11.9,
+      "composite_rate": 46.4,
+      "polar_rate": 69.6,
+      "grid_blank_rate": 0.0,
+      "repel_rate": 3.6,
+      "code_sat_median": 0.6,
+      "code_lit_median": 0.559,
+      "pixel_stats": {
+        "n_images": 41,
+        "avg_white_ratio": 64.5,
+        "avg_chroma_ratio": 16.6,
+        "avg_sat": 49.2,
+        "avg_lit": 71.0,
+        "avg_warm_ratio": 43.6,
+        "median_aspect": 1.06
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          34
+        ],
+        [
+          "ggtree",
+          24
+        ],
+        [
+          "circlize",
+          21
+        ],
+        [
+          "ape",
+          17
+        ],
+        [
+          "RColorBrewer",
+          14
+        ],
+        [
+          "dplyr",
+          12
+        ],
+        [
+          "ggtreeExtra",
+          11
+        ],
+        [
+          "grid",
+          11
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_text",
+          13
+        ],
+        [
+          "geom_fruit",
+          10
+        ],
+        [
+          "geom_point",
+          9
+        ],
+        [
+          "geom_tile",
+          9
+        ],
+        [
+          "geom_tiplab",
+          8
+        ],
+        [
+          "geom_col",
+          7
+        ],
+        [
+          "geom_treescale",
+          5
+        ],
+        [
+          "geom_segment",
+          5
+        ]
+      ],
+      "top_stats": [
+        [
+          "Hierarchical / K-means Clustering",
+          11
+        ],
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          10
+        ],
+        [
+          "Z-score / Log Normalization",
+          6
+        ],
+        [
+          "t-test",
+          2
+        ],
+        [
+          "Multiple Testing Correction (FDR/BH/Bonf)",
+          1
+        ],
+        [
+          "Differential / Enrichment (DESeq2/GSEA/GO)",
+          1
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_void",
+          12
+        ],
+        [
+          "theme_classic",
+          4
+        ],
+        [
+          "theme_tree",
+          2
+        ],
+        [
+          "theme_test",
+          1
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          32
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          14
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          9
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          8
+        ]
+      ],
+      "hue_distribution": {
+        "Red": 80,
+        "Cyan/Teal": 71,
+        "Blue": 104,
+        "Orange": 77,
+        "Yellow": 44,
+        "Green": 73,
+        "Pink/Magenta": 34,
+        "Neutral/Gray": 93,
+        "Purple": 29
+      },
+      "top_hex": [
+        [
+          "#777777",
+          5
+        ],
+        [
+          "#222222",
+          4
+        ],
+        [
+          "#555555",
+          4
+        ],
+        [
+          "#D9D9D9",
+          4
+        ],
+        [
+          "#AAAAAA",
+          3
+        ],
+        [
+          "#E41A1C",
+          3
+        ],
+        [
+          "#202020",
+          3
+        ],
+        [
+          "#E6E6E6",
+          3
+        ],
+        [
+          "#D62728",
+          3
+        ],
+        [
+          "#333333",
+          3
+        ],
+        [
+          "#7294D4",
+          3
+        ],
+        [
+          "#1F78B4",
+          3
+        ],
+        [
+          "#666666",
+          3
+        ],
+        [
+          "#00A087",
+          2
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-025",
+          "source": "顶刊美图社",
+          "title": "和弦图+UpSet图",
+          "journal": "Nature (Main)",
+          "n_lines": 65,
+          "image_primary": "tjf/tjf_025_0.png",
+          "hex_sample": [
+            "#E64B35",
+            "#4DBBD5",
+            "#00A087",
+            "#3C5488",
+            "#8491B4",
+            "#91D1C2",
+            "#B09C85",
+            "#F39B7F"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "circlize",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-030",
+          "source": "顶刊美图社",
+          "title": "分组环状热图",
+          "journal": "Cell (Main)",
+          "n_lines": 147,
+          "image_primary": "tjf/tjf_030_0.png",
+          "hex_sample": [
+            "#7DA3D0",
+            "#FCF8F9",
+            "#C78788"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "RColorBrewer",
+            "circlize",
+            "scales",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-044",
+          "source": "顶刊美图社",
+          "title": "分组环状热图-Python",
+          "journal": "Cell (Main)",
+          "n_lines": 82,
+          "image_primary": "tjf/tjf_044_0.png",
+          "hex_sample": [],
+          "geoms": [],
+          "packages": []
+        },
+        {
+          "uid": "TJF-062",
+          "source": "顶刊美图社",
+          "title": "带复杂注释的系统发育树",
+          "journal": "Cell (Main)",
+          "n_lines": 279,
+          "image_primary": "tjf/tjf_062_1.webp",
+          "hex_sample": [
+            "#FFA500",
+            "#8BC24C",
+            "#FFD700",
+            "#2196F3",
+            "#8A4B08",
+            "#D9534F",
+            "#86519D",
+            "#EE4C97"
+          ],
+          "geoms": [
+            "geom_aline",
+            "geom_fruit",
+            "geom_treescale"
+          ],
+          "packages": [
+            "ComplexUpset",
+            "RColorBrewer",
+            "ggnewscale",
+            "ggtree",
+            "ggtreeExtra",
+            "patchwork"
+          ]
+        },
+        {
+          "uid": "TJF-064",
+          "source": "顶刊美图社",
+          "title": "差异甲基化（DMR）染色体分布图",
+          "journal": "Other / Unspecified",
+          "n_lines": 118,
+          "image_primary": "tjf/tjf_064_2.webp",
+          "hex_sample": [
+            "#AAAAAA",
+            "#888888",
+            "#E41A1C",
+            "#377EB8"
+          ],
+          "geoms": [
+            "geom_density",
+            "geom_point"
+          ],
+          "packages": [
+            "RColorBrewer",
+            "circlize",
+            "dplyr",
+            "ggalign",
+            "scales"
+          ]
+        },
+        {
+          "uid": "TJF-067",
+          "source": "顶刊美图社",
+          "title": "彩虹热图",
+          "journal": "Nature (Main)",
+          "n_lines": 140,
+          "image_primary": "tjf/tjf_067_1.webp",
+          "hex_sample": [
+            "#35978F",
+            "#BF812D",
+            "#5AAE61",
+            "#9970AB",
+            "#D6604D",
+            "#4393C3",
+            "#BDD7E7",
+            "#6BAED6"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "RColorBrewer",
+            "circlize",
+            "grid",
+            "paletteer",
+            "readxl"
+          ]
+        },
+        {
+          "uid": "TJF-078",
+          "source": "顶刊美图社",
+          "title": "分组环状热图",
+          "journal": "Cell (Main)",
+          "n_lines": 137,
+          "image_primary": "tjf/tjf_078_1.webp",
+          "hex_sample": [
+            "#B0D45D",
+            "#FC8D58",
+            "#76AFDA",
+            "#F06152"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "circlize"
+          ]
+        },
+        {
+          "uid": "TJF-090",
+          "source": "顶刊美图社",
+          "title": "带聚类树的堆积柱状图",
+          "journal": "Cell (Main)",
+          "n_lines": 110,
+          "image_primary": "tjf/tjf_090_0.png",
+          "hex_sample": [
+            "#E5D25B",
+            "#599014",
+            "#E78071",
+            "#A82D06",
+            "#4592BF",
+            "#D38219",
+            "#74A764",
+            "#8CA2B4"
+          ],
+          "geoms": [
+            "geom_col",
+            "geom_tiplab"
+          ],
+          "packages": [
+            "ggtree",
+            "patchwork",
+            "scales",
+            "tidyverse"
+          ]
+        }
+      ]
+    },
+    "网络拓扑与流向关系图": {
+      "total": 52,
+      "tjf": 9,
+      "plotcase": 43,
+      "pct": 13.1,
+      "avg_lines": 84.9,
+      "avg_geoms": 2.81,
+      "avg_channels": 3.4,
+      "avg_hex_when_used": 12.0,
+      "composite_rate": 78.8,
+      "polar_rate": 7.7,
+      "grid_blank_rate": 9.6,
+      "repel_rate": 0.0,
+      "code_sat_median": 0.579,
+      "code_lit_median": 0.588,
+      "pixel_stats": {
+        "n_images": 43,
+        "avg_white_ratio": 59.6,
+        "avg_chroma_ratio": 20.5,
+        "avg_sat": 48.5,
+        "avg_lit": 75.3,
+        "avg_warm_ratio": 42.1,
+        "median_aspect": 1.27
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          37
+        ],
+        [
+          "ggraph",
+          24
+        ],
+        [
+          "igraph",
+          22
+        ],
+        [
+          "grid",
+          11
+        ],
+        [
+          "patchwork",
+          10
+        ],
+        [
+          "tidygraph",
+          10
+        ],
+        [
+          "dplyr",
+          9
+        ],
+        [
+          "ggalluvial",
+          9
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_text",
+          20
+        ],
+        [
+          "geom_node_point",
+          19
+        ],
+        [
+          "geom_node_text",
+          15
+        ],
+        [
+          "geom_edge_link",
+          9
+        ],
+        [
+          "geom_stratum",
+          8
+        ],
+        [
+          "geom_point",
+          7
+        ],
+        [
+          "geom_sankeyedge",
+          7
+        ],
+        [
+          "geom_sankeynode",
+          7
+        ]
+      ],
+      "top_stats": [
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          4
+        ],
+        [
+          "Z-score / Log Normalization",
+          3
+        ],
+        [
+          "Multiple Testing Correction (FDR/BH/Bonf)",
+          2
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_void",
+          31
+        ],
+        [
+          "theme_bw",
+          5
+        ],
+        [
+          "theme_test",
+          3
+        ],
+        [
+          "theme_graph",
+          3
+        ],
+        [
+          "theme_classic",
+          1
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          39
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          8
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          4
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          3
+        ],
+        [
+          "ggsci Journal Palettes (NPG/Lancet/JCO/AAAS/NEJM)",
+          1
+        ]
+      ],
+      "hue_distribution": {
+        "Blue": 92,
+        "Red": 81,
+        "Neutral/Gray": 57,
+        "Pink/Magenta": 36,
+        "Yellow": 31,
+        "Cyan/Teal": 73,
+        "Green": 53,
+        "Orange": 76,
+        "Purple": 30
+      },
+      "top_hex": [
+        [
+          "#4DBBD5",
+          4
+        ],
+        [
+          "#3C5488",
+          4
+        ],
+        [
+          "#DC0000",
+          4
+        ],
+        [
+          "#555555",
+          4
+        ],
+        [
+          "#DDDDDD",
+          3
+        ],
+        [
+          "#333333",
+          3
+        ],
+        [
+          "#E64B35",
+          3
+        ],
+        [
+          "#00A087",
+          3
+        ],
+        [
+          "#F39B7F",
+          3
+        ],
+        [
+          "#E41A1C",
+          3
+        ],
+        [
+          "#F28E2B",
+          3
+        ],
+        [
+          "#222222",
+          3
+        ],
+        [
+          "#FF7F00",
+          2
+        ],
+        [
+          "#91D1C2",
+          2
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-009",
+          "source": "顶刊美图社",
+          "title": "桑基堆积柱状图",
+          "journal": "Nature (Main)",
+          "n_lines": 68,
+          "image_primary": "tjf/tjf_009_0.png",
+          "hex_sample": [
+            "#01359C",
+            "#D8D7E0",
+            "#7ECFFB",
+            "#F5B0AB",
+            "#AB9FA3",
+            "#1C6DB6",
+            "#E0E0E0",
+            "#D45C53"
+          ],
+          "geoms": [
+            "geom_alluvium",
+            "geom_col",
+            "geom_stratum"
+          ],
+          "packages": [
+            "dplyr",
+            "ggalluvial",
+            "ggh4x",
+            "ggplot2",
+            "patchwork",
+            "reshape2"
+          ]
+        },
+        {
+          "uid": "TJF-019",
+          "source": "顶刊美图社",
+          "title": "桑基图",
+          "journal": "Nature (Main)",
+          "n_lines": 131,
+          "image_primary": "tjf/tjf_019_2.png",
+          "hex_sample": [
+            "#944D55",
+            "#B5555A",
+            "#D05C5F",
+            "#E46665",
+            "#F57B70",
+            "#FC9780",
+            "#FCAD98",
+            "#FDC5B2"
+          ],
+          "geoms": [
+            "geom_sankey",
+            "geom_sankey_text"
+          ],
+          "packages": [
+            "ggsankey",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-047",
+          "source": "顶刊美图社",
+          "title": "细胞通讯网络图",
+          "journal": "Cell (Main)",
+          "n_lines": 160,
+          "image_primary": "tjf/tjf_047_0.png",
+          "hex_sample": [
+            "#FFD580",
+            "#FFBF00",
+            "#B0DFE6",
+            "#7DB954",
+            "#64864A",
+            "#8FCACA",
+            "#4682B4",
+            "#CAA7DD"
+          ],
+          "geoms": [],
+          "packages": [
+            "CellChat",
+            "ComplexHeatmap",
+            "NMF",
+            "Seurat",
+            "SeuratObject",
+            "future"
+          ]
+        },
+        {
+          "uid": "TJF-048",
+          "source": "顶刊美图社",
+          "title": "聚类网络图",
+          "journal": "Nature (Main)",
+          "n_lines": 201,
+          "image_primary": "tjf/tjf_048_1.png",
+          "hex_sample": [
+            "#B00606"
+          ],
+          "geoms": [],
+          "packages": [
+            "RColorBrewer",
+            "RCy3",
+            "dplyr",
+            "ggforce",
+            "ggraph",
+            "graphlayouts"
+          ]
+        },
+        {
+          "uid": "TJF-074",
+          "source": "顶刊美图社",
+          "title": "花瓣网络图",
+          "journal": "Cell (Main)",
+          "n_lines": 49,
+          "image_primary": "tjf/tjf_074_1.webp",
+          "hex_sample": [],
+          "geoms": [
+            "geom_edge_diagonal",
+            "geom_node_point",
+            "geom_node_text"
+          ],
+          "packages": [
+            "ggraph",
+            "ggsci",
+            "readxl",
+            "tidygraph",
+            "treemap"
+          ]
+        },
+        {
+          "uid": "TJF-084",
+          "source": "顶刊美图社",
+          "title": "圆形堆积图",
+          "journal": "Nature (Main)",
+          "n_lines": 79,
+          "image_primary": "tjf/tjf_084_1.webp",
+          "hex_sample": [
+            "#5C8DC7",
+            "#EF7F29",
+            "#9A6731",
+            "#B93B3D",
+            "#6ECCDD"
+          ],
+          "geoms": [
+            "geom_node_circle",
+            "geom_node_text"
+          ],
+          "packages": [
+            "ggraph",
+            "igraph",
+            "readxl",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-086",
+          "source": "顶刊美图社",
+          "title": "桑基气泡图",
+          "journal": "Nature Communications",
+          "n_lines": 127,
+          "image_primary": "tjf/tjf_086_0.png",
+          "hex_sample": [
+            "#FCC393",
+            "#95E0A7",
+            "#72CDD4",
+            "#FCADAE",
+            "#D2C0E8",
+            "#A97DCF",
+            "#4B5AAC",
+            "#6D9CCD"
+          ],
+          "geoms": [
+            "geom_point",
+            "geom_sankeyedge",
+            "geom_sankeynode",
+            "geom_text"
+          ],
+          "packages": [
+            "ggsankeyfier",
+            "patchwork",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-103",
+          "source": "顶刊美图社",
+          "title": "环状树图+多轨道热图",
+          "journal": "Cell (Main)",
+          "n_lines": 159,
+          "image_primary": "tjf/tjf_103_0.png",
+          "hex_sample": [
+            "#AE159D",
+            "#EE7100",
+            "#2DB77B",
+            "#302C9B",
+            "#00AEEF",
+            "#BE9FCC",
+            "#FFB64C",
+            "#8DB84E"
+          ],
+          "geoms": [
+            "geom_arc_bar",
+            "geom_circle",
+            "geom_edge_diagonal",
+            "geom_text"
+          ],
+          "packages": [
+            "cowplot",
+            "ggforce",
+            "ggraph",
+            "tidygraph",
+            "tidyverse"
+          ]
+        }
+      ]
+    },
+    "矩阵与相关性热图": {
+      "total": 41,
+      "tjf": 10,
+      "plotcase": 31,
+      "pct": 10.3,
+      "avg_lines": 86.3,
+      "avg_geoms": 1.98,
+      "avg_channels": 1.98,
+      "avg_hex_when_used": 7.6,
+      "composite_rate": 82.9,
+      "polar_rate": 0.0,
+      "grid_blank_rate": 7.3,
+      "repel_rate": 0.0,
+      "code_sat_median": 0.583,
+      "code_lit_median": 0.575,
+      "pixel_stats": {
+        "n_images": 31,
+        "avg_white_ratio": 44.1,
+        "avg_chroma_ratio": 27.9,
+        "avg_sat": 48.6,
+        "avg_lit": 71.9,
+        "avg_warm_ratio": 45.0,
+        "median_aspect": 1.22
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          36
+        ],
+        [
+          "ComplexHeatmap",
+          14
+        ],
+        [
+          "readxl",
+          12
+        ],
+        [
+          "RColorBrewer",
+          11
+        ],
+        [
+          "grid",
+          10
+        ],
+        [
+          "circlize",
+          9
+        ],
+        [
+          "corrplot",
+          7
+        ],
+        [
+          "patchwork",
+          7
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_tile",
+          23
+        ],
+        [
+          "geom_text",
+          15
+        ],
+        [
+          "geom_point",
+          12
+        ],
+        [
+          "geom_couple",
+          4
+        ],
+        [
+          "geom_mark",
+          3
+        ],
+        [
+          "geom_segment",
+          3
+        ],
+        [
+          "geom_square",
+          2
+        ],
+        [
+          "geom_line",
+          2
+        ]
+      ],
+      "top_stats": [
+        [
+          "Correlation (Spearman/Pearson)",
+          8
+        ],
+        [
+          "Z-score / Log Normalization",
+          6
+        ],
+        [
+          "Multiple Testing Correction (FDR/BH/Bonf)",
+          3
+        ],
+        [
+          "Hierarchical / K-means Clustering",
+          3
+        ],
+        [
+          "Mantel Test / Procrustes",
+          2
+        ],
+        [
+          "Regression / Smoothing (LM/LOESS/GAM)",
+          2
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_void",
+          8
+        ],
+        [
+          "theme_test",
+          5
+        ],
+        [
+          "theme_classic",
+          2
+        ],
+        [
+          "theme_minimal",
+          2
+        ],
+        [
+          "theme_bw",
+          1
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          25
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          22
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          11
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          10
+        ],
+        [
+          "Viridis Family (viridis/magma/plasma/turbo)",
+          2
+        ]
+      ],
+      "hue_distribution": {
+        "Blue": 73,
+        "Red": 25,
+        "Orange": 33,
+        "Green": 30,
+        "Purple": 15,
+        "Yellow": 7,
+        "Neutral/Gray": 35,
+        "Pink/Magenta": 19,
+        "Cyan/Teal": 29
+      },
+      "top_hex": [
+        [
+          "#BDBDBD",
+          3
+        ],
+        [
+          "#4DAF4A",
+          3
+        ],
+        [
+          "#7294D4",
+          2
+        ],
+        [
+          "#E6A0C4",
+          2
+        ],
+        [
+          "#66C2D7",
+          2
+        ],
+        [
+          "#B2182B",
+          2
+        ],
+        [
+          "#984EA3",
+          2
+        ],
+        [
+          "#5785C1",
+          2
+        ],
+        [
+          "#5A77D1",
+          2
+        ],
+        [
+          "#EC7A05",
+          2
+        ],
+        [
+          "#82B7F5",
+          2
+        ],
+        [
+          "#69AADB",
+          2
+        ],
+        [
+          "#D45590",
+          2
+        ],
+        [
+          "#1772B4",
+          1
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-004",
+          "source": "顶刊美图社",
+          "title": "相关性热图附P值标记",
+          "journal": "Nature (Main)",
+          "n_lines": 73,
+          "image_primary": "tjf/tjf_004_0.png",
+          "hex_sample": [
+            "#1772B4",
+            "#DE1C31"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "circlize",
+            "openxlsx",
+            "pacman",
+            "reshape2",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-014",
+          "source": "顶刊美图社",
+          "title": "网络相关性热图",
+          "journal": "Science (Main)",
+          "n_lines": 96,
+          "image_primary": "tjf/tjf_014_0.png",
+          "hex_sample": [],
+          "geoms": [
+            "geom_couple",
+            "geom_mark",
+            "geom_point",
+            "geom_square"
+          ],
+          "packages": [
+            "RColorBrewer",
+            "ggnewscale",
+            "linkET",
+            "tidyverse",
+            "vegan"
+          ]
+        },
+        {
+          "uid": "TJF-015",
+          "source": "顶刊美图社",
+          "title": "组合热图",
+          "journal": "Nature (Main)",
+          "n_lines": 106,
+          "image_primary": "tjf/tjf_015_1.png",
+          "hex_sample": [
+            "#E65100",
+            "#5F9E5F",
+            "#A074B6"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "circlize",
+            "dendsort",
+            "openxlsx",
+            "tidyverse",
+            "viridis"
+          ]
+        },
+        {
+          "uid": "TJF-024",
+          "source": "顶刊美图社",
+          "title": "经典相关性热图",
+          "journal": "Nature (Main)",
+          "n_lines": 111,
+          "image_primary": "tjf/tjf_024_0.png",
+          "hex_sample": [
+            "#F9A80A",
+            "#03018D",
+            "#FF0100",
+            "#7030A1",
+            "#FEC100",
+            "#757170",
+            "#00B151"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "circlize",
+            "corrplot",
+            "readxl",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-046",
+          "source": "顶刊美图社",
+          "title": "单细胞之marker基因表达热图",
+          "journal": "Cell (Main)",
+          "n_lines": 73,
+          "image_primary": "tjf/tjf_046_1.png",
+          "hex_sample": [
+            "#CF9FFF",
+            "#E7C7DC",
+            "#CAA7DD",
+            "#953553",
+            "#A15891",
+            "#9C58A1",
+            "#79127F",
+            "#BF40BF"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "Seurat",
+            "circlize",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-060",
+          "source": "顶刊美图社",
+          "title": "沃罗诺伊树图",
+          "journal": "Science (Main)",
+          "n_lines": 263,
+          "image_primary": "tjf/tjf_060_1.webp",
+          "hex_sample": [
+            "#696867",
+            "#503F8F",
+            "#FF623F",
+            "#FF923F",
+            "#73C7A6",
+            "#A1A9D0",
+            "#81E06E",
+            "#E68CFF"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "WeightedTreemaps",
+            "colorspace",
+            "dplyr",
+            "knitr",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-066",
+          "source": "顶刊美图社",
+          "title": "时间序列折线图+流线图+拟合曲线图",
+          "journal": "Nature (Main)",
+          "n_lines": 308,
+          "image_primary": "tjf/tjf_066_1.webp",
+          "hex_sample": [
+            "#BF812D",
+            "#35978F"
+          ],
+          "geoms": [
+            "geom_density",
+            "geom_line",
+            "geom_smooth",
+            "geom_stream",
+            "geom_stream_label",
+            "geom_text"
+          ],
+          "packages": [
+            "corrplot",
+            "cowplot",
+            "ggh4x",
+            "ggpubr",
+            "ggstream",
+            "grid"
+          ]
+        },
+        {
+          "uid": "TJF-068",
+          "source": "顶刊美图社",
+          "title": "临床特征热图",
+          "journal": "Nature Medicine",
+          "n_lines": 93,
+          "image_primary": "tjf/tjf_068_1.webp",
+          "hex_sample": [
+            "#9BD3F4",
+            "#BBBDC0",
+            "#3C5488",
+            "#B09C85",
+            "#91C7BA",
+            "#CDB87D",
+            "#E8EAF5",
+            "#7AA8CE"
+          ],
+          "geoms": [],
+          "packages": [
+            "ComplexHeatmap",
+            "circlize",
+            "tidyverse"
+          ]
+        }
+      ]
+    },
+    "条形比较与堆叠构成图": {
+      "total": 39,
+      "tjf": 7,
+      "plotcase": 32,
+      "pct": 9.8,
+      "avg_lines": 76.7,
+      "avg_geoms": 2.92,
+      "avg_channels": 3.46,
+      "avg_hex_when_used": 8.9,
+      "composite_rate": 76.9,
+      "polar_rate": 28.2,
+      "grid_blank_rate": 25.6,
+      "repel_rate": 0.0,
+      "code_sat_median": 0.621,
+      "code_lit_median": 0.6,
+      "pixel_stats": {
+        "n_images": 32,
+        "avg_white_ratio": 59.2,
+        "avg_chroma_ratio": 21.2,
+        "avg_sat": 51.2,
+        "avg_lit": 63.9,
+        "avg_warm_ratio": 46.1,
+        "median_aspect": 1.39
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          33
+        ],
+        [
+          "patchwork",
+          10
+        ],
+        [
+          "dplyr",
+          7
+        ],
+        [
+          "ggtext",
+          7
+        ],
+        [
+          "readxl",
+          6
+        ],
+        [
+          "geomtextpath",
+          6
+        ],
+        [
+          "ggplot2",
+          5
+        ],
+        [
+          "scales",
+          5
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_col",
+          19
+        ],
+        [
+          "geom_point",
+          18
+        ],
+        [
+          "geom_text",
+          17
+        ],
+        [
+          "geom_bar",
+          11
+        ],
+        [
+          "geom_errorbar",
+          9
+        ],
+        [
+          "geom_segment",
+          6
+        ],
+        [
+          "geom_hline",
+          6
+        ],
+        [
+          "geom_textpath",
+          6
+        ]
+      ],
+      "top_stats": [
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          11
+        ],
+        [
+          "t-test",
+          3
+        ],
+        [
+          "Regression / Smoothing (LM/LOESS/GAM)",
+          2
+        ],
+        [
+          "stat_compare_means / ggsignif",
+          2
+        ],
+        [
+          "ANOVA / Kruskal-Wallis",
+          2
+        ],
+        [
+          "Hierarchical / K-means Clustering",
+          1
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_classic",
+          15
+        ],
+        [
+          "theme_void",
+          12
+        ],
+        [
+          "theme_bw",
+          6
+        ],
+        [
+          "theme_test",
+          4
+        ],
+        [
+          "theme_minimal",
+          3
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          35
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          7
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          4
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          4
+        ],
+        [
+          "Viridis Family (viridis/magma/plasma/turbo)",
+          1
+        ]
+      ],
+      "hue_distribution": {
+        "Neutral/Gray": 49,
+        "Pink/Magenta": 13,
+        "Blue": 67,
+        "Cyan/Teal": 39,
+        "Green": 31,
+        "Red": 55,
+        "Yellow": 22,
+        "Orange": 42,
+        "Purple": 13
+      },
+      "top_hex": [
+        [
+          "#333333",
+          3
+        ],
+        [
+          "#CC79A8",
+          2
+        ],
+        [
+          "#0EA079",
+          2
+        ],
+        [
+          "#5AB4E5",
+          2
+        ],
+        [
+          "#D99BBB",
+          2
+        ],
+        [
+          "#3F3F3F",
+          2
+        ],
+        [
+          "#D55E00",
+          2
+        ],
+        [
+          "#009E73",
+          2
+        ],
+        [
+          "#A6CEE3",
+          2
+        ],
+        [
+          "#FDBF6F",
+          2
+        ],
+        [
+          "#BDBDBD",
+          2
+        ],
+        [
+          "#555555",
+          2
+        ],
+        [
+          "#FF0000",
+          2
+        ],
+        [
+          "#D3D1D2",
+          1
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-001",
+          "source": "顶刊美图社",
+          "title": "分面堆积柱状图",
+          "journal": "Nature (Main)",
+          "n_lines": 56,
+          "image_primary": "tjf/tjf_001_0.png",
+          "hex_sample": [
+            "#D3D1D2",
+            "#CC79A8",
+            "#7AC0EA",
+            "#0EA079",
+            "#68C49D",
+            "#EACEDF",
+            "#5AB4E5",
+            "#D99BBB"
+          ],
+          "geoms": [
+            "geom_bar"
+          ],
+          "packages": [
+            "pacman",
+            "reshape2"
+          ]
+        },
+        {
+          "uid": "TJF-002",
+          "source": "顶刊美图社",
+          "title": "径向堆积柱状图",
+          "journal": "Nature (Main)",
+          "n_lines": 145,
+          "image_primary": "tjf/tjf_002_0.png",
+          "hex_sample": [
+            "#8F888B",
+            "#9B8191",
+            "#E87482",
+            "#F7A899",
+            "#F9F299",
+            "#D99BBB",
+            "#D7E698",
+            "#5AB4E5"
+          ],
+          "geoms": [
+            "geom_bar",
+            "geom_segment",
+            "geom_text"
+          ],
+          "packages": [
+            "dplyr",
+            "ggplot2",
+            "openxlsx",
+            "pacman"
+          ]
+        },
+        {
+          "uid": "TJF-013",
+          "source": "顶刊美图社",
+          "title": "气泡热图",
+          "journal": "Science (Main)",
+          "n_lines": 120,
+          "image_primary": "tjf/tjf_013_1.png",
+          "hex_sample": [
+            "#0EA079",
+            "#069BDA",
+            "#CC79A8"
+          ],
+          "geoms": [
+            "geom_col",
+            "geom_hline",
+            "geom_point"
+          ],
+          "packages": [
+            "dplyr",
+            "ggplot2",
+            "patchwork"
+          ]
+        },
+        {
+          "uid": "TJF-026",
+          "source": "顶刊美图社",
+          "title": "分面堆积柱状图",
+          "journal": "Nature (Main)",
+          "n_lines": 104,
+          "image_primary": "tjf/tjf_026_0.png",
+          "hex_sample": [
+            "#F3BDA5",
+            "#B7E4C7",
+            "#D8B4E2",
+            "#1F77B4",
+            "#F9D68D",
+            "#FF847C",
+            "#E0E0E0",
+            "#7FBEEB"
+          ],
+          "geoms": [
+            "geom_bar"
+          ],
+          "packages": [
+            "patchwork",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-027",
+          "source": "顶刊美图社",
+          "title": "带聚类树的气泡热图",
+          "journal": "Nature (Main)",
+          "n_lines": 90,
+          "image_primary": "tjf/tjf_027_0.png",
+          "hex_sample": [
+            "#EFEDF5",
+            "#BCBDDC",
+            "#756BB1",
+            "#FCFBFD",
+            "#DADAEB",
+            "#9E9AC8",
+            "#807DBA",
+            "#6A51A3"
+          ],
+          "geoms": [
+            "geom_col",
+            "geom_point"
+          ],
+          "packages": [
+            "circlize",
+            "dendextend",
+            "dplyr",
+            "ggplot2",
+            "patchwork",
+            "viridis"
+          ]
+        },
+        {
+          "uid": "TJF-055",
+          "source": "顶刊美图社",
+          "title": "带有误差棒、坐标轴截断和科学计数法的堆积柱状图",
+          "journal": "Nature Medicine",
+          "n_lines": 129,
+          "image_primary": "tjf/tjf_055_0.png",
+          "hex_sample": [
+            "#EE322D",
+            "#F37F80",
+            "#F7F29F",
+            "#62BC45",
+            "#108643",
+            "#3875BC",
+            "#2054A7",
+            "#243370"
+          ],
+          "geoms": [
+            "geom_bar",
+            "geom_errorbar"
+          ],
+          "packages": [
+            "dplyr",
+            "ggbreak",
+            "ggplot2",
+            "readxl",
+            "scales",
+            "writexl"
+          ]
+        },
+        {
+          "uid": "TJF-096",
+          "source": "顶刊美图社",
+          "title": "多层同心环形堆叠柱状图",
+          "journal": "Science (Main)",
+          "n_lines": 58,
+          "image_primary": "tjf/tjf_096_0.png",
+          "hex_sample": [
+            "#F3766B",
+            "#FFA447",
+            "#3282BD",
+            "#9FA8D0",
+            "#AABBC9",
+            "#8E6DB7",
+            "#3F3F3F",
+            "#4A4A4A"
+          ],
+          "geoms": [
+            "geom_col",
+            "geom_text"
+          ],
+          "packages": [
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "PC-配对连线条图",
+          "source": "PlotCase",
+          "title": "配对连线条图",
+          "journal": "Other / Unspecified",
+          "n_lines": 66,
+          "image_primary": "plotcase/pc_003.png",
+          "hex_sample": [
+            "#9E1F1F",
+            "#B22222",
+            "#CF2A27",
+            "#F05A50",
+            "#F4A6A3",
+            "#F6C1BE",
+            "#E6E6E6",
+            "#DDDDDD"
+          ],
+          "geoms": [
+            "geom_rect",
+            "geom_segment",
+            "geom_text"
+          ],
+          "packages": [
+            "tidyverse"
+          ]
+        }
+      ]
+    },
+    "高维排序与相关性散点图": {
+      "total": 36,
+      "tjf": 9,
+      "plotcase": 27,
+      "pct": 9.1,
+      "avg_lines": 67.1,
+      "avg_geoms": 2.69,
+      "avg_channels": 3.33,
+      "avg_hex_when_used": 4.8,
+      "composite_rate": 72.2,
+      "polar_rate": 0.0,
+      "grid_blank_rate": 19.4,
+      "repel_rate": 16.7,
+      "code_sat_median": 0.632,
+      "code_lit_median": 0.553,
+      "pixel_stats": {
+        "n_images": 27,
+        "avg_white_ratio": 64.8,
+        "avg_chroma_ratio": 9.7,
+        "avg_sat": 48.2,
+        "avg_lit": 75.5,
+        "avg_warm_ratio": 43.4,
+        "median_aspect": 1.45
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          27
+        ],
+        [
+          "ggplot2",
+          9
+        ],
+        [
+          "patchwork",
+          8
+        ],
+        [
+          "ggtext",
+          7
+        ],
+        [
+          "ggrepel",
+          6
+        ],
+        [
+          "RColorBrewer",
+          5
+        ],
+        [
+          "readxl",
+          5
+        ],
+        [
+          "grid",
+          5
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_point",
+          33
+        ],
+        [
+          "geom_vline",
+          9
+        ],
+        [
+          "geom_segment",
+          7
+        ],
+        [
+          "geom_text",
+          7
+        ],
+        [
+          "geom_hline",
+          5
+        ],
+        [
+          "geom_rect",
+          4
+        ],
+        [
+          "geom_text_repel",
+          3
+        ],
+        [
+          "geom_polygon",
+          3
+        ]
+      ],
+      "top_stats": [
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          4
+        ],
+        [
+          "Regression / Smoothing (LM/LOESS/GAM)",
+          3
+        ],
+        [
+          "PCA / PCoA / NMDS / RDA / UMAP",
+          3
+        ],
+        [
+          "Z-score / Log Normalization",
+          1
+        ],
+        [
+          "Correlation (Spearman/Pearson)",
+          1
+        ],
+        [
+          "ANOVA / Kruskal-Wallis",
+          1
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_classic",
+          9
+        ],
+        [
+          "theme_test",
+          8
+        ],
+        [
+          "theme_bw",
+          7
+        ],
+        [
+          "theme_void",
+          7
+        ],
+        [
+          "theme_rgbw",
+          2
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          27
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          8
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          6
+        ],
+        [
+          "Viridis Family (viridis/magma/plasma/turbo)",
+          3
+        ],
+        [
+          "ggsci Journal Palettes (NPG/Lancet/JCO/AAAS/NEJM)",
+          2
+        ]
+      ],
+      "hue_distribution": {
+        "Orange": 17,
+        "Yellow": 10,
+        "Green": 14,
+        "Blue": 26,
+        "Pink/Magenta": 6,
+        "Red": 17,
+        "Purple": 6,
+        "Cyan/Teal": 19,
+        "Neutral/Gray": 23
+      },
+      "top_hex": [
+        [
+          "#444444",
+          4
+        ],
+        [
+          "#E64B35",
+          3
+        ],
+        [
+          "#555555",
+          3
+        ],
+        [
+          "#4D3F72",
+          2
+        ],
+        [
+          "#BF812D",
+          2
+        ],
+        [
+          "#35978F",
+          2
+        ],
+        [
+          "#56B4E9",
+          2
+        ],
+        [
+          "#00A087",
+          2
+        ],
+        [
+          "#4575B4",
+          2
+        ],
+        [
+          "#ABD9E9",
+          2
+        ],
+        [
+          "#E0F3F8",
+          2
+        ],
+        [
+          "#FFFFBF",
+          2
+        ],
+        [
+          "#FDAE61",
+          2
+        ],
+        [
+          "#D73027",
+          2
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-022",
+          "source": "顶刊美图社",
+          "title": "散点图附边缘分布注释",
+          "journal": "Nature (Main)",
+          "n_lines": 65,
+          "image_primary": "tjf/tjf_022_1.png",
+          "hex_sample": [
+            "#FDB35F",
+            "#FEFFB5",
+            "#B2DE69",
+            "#BDBBD7",
+            "#FDCDE6",
+            "#7BA4CC",
+            "#7BA4CA",
+            "#CD6453"
+          ],
+          "geoms": [
+            "geom_point",
+            "geom_xsidedensity",
+            "geom_xsidehistogram",
+            "geom_ysidedensity",
+            "geom_ysidehistogram"
+          ],
+          "packages": [
+            "ggside",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-034",
+          "source": "顶刊美图社",
+          "title": "嵌套图",
+          "journal": "Nature (Main)",
+          "n_lines": 178,
+          "image_primary": "tjf/tjf_034_1.png",
+          "hex_sample": [
+            "#4D3F72"
+          ],
+          "geoms": [
+            "geom_point",
+            "geom_point_rast",
+            "geom_rect"
+          ],
+          "packages": [
+            "ggrastr",
+            "patchwork",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-035",
+          "source": "顶刊美图社",
+          "title": "分面散点图带基因标签",
+          "journal": "Nature (Main)",
+          "n_lines": 45,
+          "image_primary": "tjf/tjf_035_0.png",
+          "hex_sample": [
+            "#4D3F72"
+          ],
+          "geoms": [
+            "geom_hline",
+            "geom_point",
+            "geom_point_rast",
+            "geom_text_repel",
+            "geom_vline"
+          ],
+          "packages": [
+            "ggrastr",
+            "ggrepel",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-040",
+          "source": "顶刊美图社",
+          "title": "Whittaker生物群系图",
+          "journal": "Science (Main)",
+          "n_lines": 98,
+          "image_primary": "tjf/tjf_040_0.png",
+          "hex_sample": [],
+          "geoms": [
+            "geom_point",
+            "geom_polygon"
+          ],
+          "packages": [
+            "cowplot",
+            "ggplot2",
+            "ggpubr",
+            "plotbiomes",
+            "tidyverse",
+            "viridis"
+          ]
+        },
+        {
+          "uid": "TJF-051",
+          "source": "顶刊美图社",
+          "title": "星云图",
+          "journal": "Nature (Main)",
+          "n_lines": 68,
+          "image_primary": "tjf/tjf_051_1.png",
+          "hex_sample": [],
+          "geoms": [
+            "geom_point",
+            "geom_polygon"
+          ],
+          "packages": [
+            "ggplot2",
+            "ggpubr",
+            "viridis"
+          ]
+        },
+        {
+          "uid": "TJF-054",
+          "source": "顶刊美图社",
+          "title": "多变量比较和相关性分析矩阵图",
+          "journal": "Other / Unspecified",
+          "n_lines": 90,
+          "image_primary": "tjf/tjf_054_0.png",
+          "hex_sample": [
+            "#4489C8",
+            "#ED7E7A",
+            "#FFCD44",
+            "#132B43",
+            "#56B1F7"
+          ],
+          "geoms": [
+            "geom_bin2d"
+          ],
+          "packages": [
+            "GGally",
+            "ggsci"
+          ]
+        },
+        {
+          "uid": "TJF-065",
+          "source": "顶刊美图社",
+          "title": "三元相图",
+          "journal": "Nature (Main)",
+          "n_lines": 86,
+          "image_primary": "tjf/tjf_065_0.webp",
+          "hex_sample": [
+            "#BF812D",
+            "#35978F"
+          ],
+          "geoms": [
+            "geom_point"
+          ],
+          "packages": [
+            "RColorBrewer",
+            "ggtern",
+            "readxl",
+            "rstatix",
+            "scales",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-092",
+          "source": "顶刊美图社",
+          "title": "渐变背景散点图",
+          "journal": "Nature (Main)",
+          "n_lines": 118,
+          "image_primary": "tjf/tjf_092_0.png",
+          "hex_sample": [
+            "#5F9E5F",
+            "#A074B6"
+          ],
+          "geoms": [
+            "geom_point",
+            "geom_tile_rast"
+          ],
+          "packages": [
+            "RColorBrewer",
+            "dplyr",
+            "ggplot2",
+            "ggrastr",
+            "rdist"
+          ]
+        }
+      ]
+    },
+    "组间分布与统计比较图": {
+      "total": 34,
+      "tjf": 9,
+      "plotcase": 25,
+      "pct": 8.6,
+      "avg_lines": 79.5,
+      "avg_geoms": 3.03,
+      "avg_channels": 3.38,
+      "avg_hex_when_used": 5.7,
+      "composite_rate": 88.2,
+      "polar_rate": 0.0,
+      "grid_blank_rate": 32.4,
+      "repel_rate": 0.0,
+      "code_sat_median": 0.633,
+      "code_lit_median": 0.587,
+      "pixel_stats": {
+        "n_images": 25,
+        "avg_white_ratio": 62.2,
+        "avg_chroma_ratio": 12.3,
+        "avg_sat": 42.0,
+        "avg_lit": 66.1,
+        "avg_warm_ratio": 47.3,
+        "median_aspect": 1.57
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          26
+        ],
+        [
+          "patchwork",
+          15
+        ],
+        [
+          "ggpubr",
+          14
+        ],
+        [
+          "ggplot2",
+          10
+        ],
+        [
+          "rstatix",
+          7
+        ],
+        [
+          "ggtext",
+          7
+        ],
+        [
+          "grid",
+          6
+        ],
+        [
+          "ggridges",
+          6
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_boxplot",
+          18
+        ],
+        [
+          "geom_point",
+          15
+        ],
+        [
+          "geom_text",
+          8
+        ],
+        [
+          "geom_violin",
+          7
+        ],
+        [
+          "geom_line",
+          7
+        ],
+        [
+          "geom_hline",
+          6
+        ],
+        [
+          "geom_jitter",
+          5
+        ],
+        [
+          "geom_vline",
+          4
+        ]
+      ],
+      "top_stats": [
+        [
+          "Wilcoxon / Mann-Whitney",
+          13
+        ],
+        [
+          "stat_compare_means / ggsignif",
+          13
+        ],
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          10
+        ],
+        [
+          "Multiple Testing Correction (FDR/BH/Bonf)",
+          7
+        ],
+        [
+          "t-test",
+          4
+        ],
+        [
+          "Z-score / Log Normalization",
+          3
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_classic",
+          18
+        ],
+        [
+          "theme_test",
+          6
+        ],
+        [
+          "theme_void",
+          4
+        ],
+        [
+          "theme_bw",
+          4
+        ],
+        [
+          "theme_minimal",
+          3
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          26
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          5
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          5
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          3
+        ],
+        [
+          "ggsci Journal Palettes (NPG/Lancet/JCO/AAAS/NEJM)",
+          3
+        ]
+      ],
+      "hue_distribution": {
+        "Blue": 30,
+        "Red": 21,
+        "Cyan/Teal": 25,
+        "Yellow": 11,
+        "Neutral/Gray": 28,
+        "Orange": 29,
+        "Green": 9,
+        "Pink/Magenta": 12,
+        "Purple": 5
+      },
+      "top_hex": [
+        [
+          "#BF812D",
+          3
+        ],
+        [
+          "#35978F",
+          3
+        ],
+        [
+          "#F0F0F0",
+          2
+        ],
+        [
+          "#E5E5E5",
+          2
+        ],
+        [
+          "#E6A0C4",
+          2
+        ],
+        [
+          "#1772B4",
+          1
+        ],
+        [
+          "#DE1C31",
+          1
+        ],
+        [
+          "#4489C8",
+          1
+        ],
+        [
+          "#ED7E7A",
+          1
+        ],
+        [
+          "#008F91",
+          1
+        ],
+        [
+          "#FFCD44",
+          1
+        ],
+        [
+          "#F6EB5E",
+          1
+        ],
+        [
+          "#CD8280",
+          1
+        ],
+        [
+          "#54D0B4",
+          1
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-003",
+          "source": "顶刊美图社",
+          "title": "分组比较小提琴图",
+          "journal": "Nature (Main)",
+          "n_lines": 66,
+          "image_primary": "tjf/tjf_003_0.png",
+          "hex_sample": [
+            "#1772B4",
+            "#DE1C31"
+          ],
+          "geoms": [
+            "geom_boxplot",
+            "geom_violin"
+          ],
+          "packages": [
+            "circlize",
+            "ggplot2",
+            "ggpubr",
+            "openxlsx",
+            "pacman",
+            "patchwork"
+          ]
+        },
+        {
+          "uid": "TJF-006",
+          "source": "顶刊美图社",
+          "title": "分组折线图+蜂群点图+柱状图",
+          "journal": "Nature (Main)",
+          "n_lines": 201,
+          "image_primary": "tjf/tjf_006_0.png",
+          "hex_sample": [
+            "#4489C8",
+            "#ED7E7A",
+            "#008F91",
+            "#FFCD44"
+          ],
+          "geoms": [
+            "geom_beeswarm",
+            "geom_hline",
+            "geom_jitter",
+            "geom_rect",
+            "geom_vline"
+          ],
+          "packages": [
+            "ggbeeswarm",
+            "ggplot2",
+            "grid",
+            "openxlsx",
+            "reshape2"
+          ]
+        },
+        {
+          "uid": "TJF-016",
+          "source": "顶刊美图社",
+          "title": "山脊图",
+          "journal": "Nature (Main)",
+          "n_lines": 81,
+          "image_primary": "tjf/tjf_016_0.png",
+          "hex_sample": [
+            "#F6EB5E",
+            "#CD8280",
+            "#F0F0F0",
+            "#54D0B4",
+            "#D2D1D1",
+            "#78C3ED",
+            "#E69F00",
+            "#CBDFF3"
+          ],
+          "geoms": [
+            "geom_col",
+            "geom_density_ridges",
+            "geom_point"
+          ],
+          "packages": [
+            "ggridges",
+            "patchwork",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-017",
+          "source": "顶刊美图社",
+          "title": "箱线图小提琴图云雨图",
+          "journal": "Nature (Main)",
+          "n_lines": 116,
+          "image_primary": "tjf/tjf_017_0.png",
+          "hex_sample": [
+            "#889ECE",
+            "#F4E636",
+            "#29C4A1",
+            "#F3640E",
+            "#E2615E",
+            "#FECFC8",
+            "#7DBEE6"
+          ],
+          "geoms": [
+            "geom_boxplot",
+            "geom_half_violin",
+            "geom_jitter",
+            "geom_line",
+            "geom_point",
+            "geom_violin"
+          ],
+          "packages": [
+            "gghalves",
+            "ggpubr",
+            "patchwork",
+            "rstatix",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-076",
+          "source": "顶刊美图社",
+          "title": "云雨图",
+          "journal": "Nature Communications",
+          "n_lines": 235,
+          "image_primary": "tjf/tjf_076_1.webp",
+          "hex_sample": [
+            "#3A3E96",
+            "#AD3D3E",
+            "#50A293",
+            "#E8B75E",
+            "#9BC2D4",
+            "#B11931"
+          ],
+          "geoms": [
+            "geom_boxplot",
+            "geom_half_violin",
+            "geom_jitter",
+            "geom_point",
+            "geom_rain"
+          ],
+          "packages": [
+            "gghalves",
+            "ggplot2",
+            "ggpp",
+            "ggpubr",
+            "ggrain",
+            "readxl"
+          ]
+        },
+        {
+          "uid": "TJF-077",
+          "source": "顶刊美图社",
+          "title": "带有底部条码的山峦图",
+          "journal": "Nature (Main)",
+          "n_lines": 84,
+          "image_primary": "tjf/tjf_077_1.webp",
+          "hex_sample": [
+            "#7AB8C4",
+            "#B08AA8",
+            "#8AA0C0",
+            "#98C0A0",
+            "#D0C090",
+            "#D09090"
+          ],
+          "geoms": [
+            "geom_density_ridges"
+          ],
+          "packages": [
+            "ggridges",
+            "patchwork",
+            "readxl",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-095",
+          "source": "顶刊美图社",
+          "title": "PCoA散点图附边缘箱线图",
+          "journal": "Nature (Main)",
+          "n_lines": 73,
+          "image_primary": "tjf/tjf_095_0.png",
+          "hex_sample": [
+            "#F90404",
+            "#F78310",
+            "#FBD123",
+            "#ECA4C9",
+            "#B5DD88",
+            "#41C0B4",
+            "#4397BB",
+            "#CB4563"
+          ],
+          "geoms": [
+            "geom_point"
+          ],
+          "packages": [
+            "cowplot",
+            "dplyr",
+            "ggExtra",
+            "ggplot2",
+            "ggpubr",
+            "grid"
+          ]
+        },
+        {
+          "uid": "TJF-108",
+          "source": "顶刊美图社",
+          "title": "渐变色山峦图",
+          "journal": "Nature (Main)",
+          "n_lines": 97,
+          "image_primary": "tjf/tjf_108_0.png",
+          "hex_sample": [
+            "#3B4CC0",
+            "#9EBEFF",
+            "#DDDCDC",
+            "#F7AC8E",
+            "#B40426"
+          ],
+          "geoms": [
+            "geom_ridgeline_gradient",
+            "geom_vline"
+          ],
+          "packages": [
+            "RColorBrewer",
+            "ggridges",
+            "patchwork",
+            "scales",
+            "tidyverse"
+          ]
+        }
+      ]
+    },
+    "集合交叉与局部构成图": {
+      "total": 33,
+      "tjf": 10,
+      "plotcase": 23,
+      "pct": 8.3,
+      "avg_lines": 87.1,
+      "avg_geoms": 2.03,
+      "avg_channels": 2.58,
+      "avg_hex_when_used": 10.6,
+      "composite_rate": 66.7,
+      "polar_rate": 21.2,
+      "grid_blank_rate": 12.1,
+      "repel_rate": 6.1,
+      "code_sat_median": 0.679,
+      "code_lit_median": 0.563,
+      "pixel_stats": {
+        "n_images": 23,
+        "avg_white_ratio": 53.8,
+        "avg_chroma_ratio": 28.2,
+        "avg_sat": 51.9,
+        "avg_lit": 65.3,
+        "avg_warm_ratio": 41.5,
+        "median_aspect": 1.23
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          27
+        ],
+        [
+          "ggtext",
+          9
+        ],
+        [
+          "ggplot2",
+          8
+        ],
+        [
+          "ggforce",
+          7
+        ],
+        [
+          "dplyr",
+          6
+        ],
+        [
+          "patchwork",
+          6
+        ],
+        [
+          "grid",
+          6
+        ],
+        [
+          "RColorBrewer",
+          4
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_text",
+          12
+        ],
+        [
+          "geom_point",
+          6
+        ],
+        [
+          "geom_arc_bar",
+          5
+        ],
+        [
+          "geom_col",
+          5
+        ],
+        [
+          "geom_rect",
+          5
+        ],
+        [
+          "geom_segment",
+          3
+        ],
+        [
+          "geom_polygon",
+          3
+        ],
+        [
+          "geom_arc",
+          2
+        ]
+      ],
+      "top_stats": [
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          1
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_void",
+          16
+        ],
+        [
+          "theme_bw",
+          2
+        ],
+        [
+          "theme_no_axes",
+          2
+        ],
+        [
+          "theme_minimal",
+          2
+        ],
+        [
+          "theme_classic",
+          2
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          22
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          4
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          3
+        ],
+        [
+          "ggsci Journal Palettes (NPG/Lancet/JCO/AAAS/NEJM)",
+          1
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          1
+        ]
+      ],
+      "hue_distribution": {
+        "Neutral/Gray": 35,
+        "Red": 44,
+        "Orange": 48,
+        "Green": 30,
+        "Blue": 63,
+        "Cyan/Teal": 31,
+        "Pink/Magenta": 21,
+        "Yellow": 24,
+        "Purple": 22
+      },
+      "top_hex": [
+        [
+          "#984EA3",
+          3
+        ],
+        [
+          "#007A87",
+          2
+        ],
+        [
+          "#555555",
+          2
+        ],
+        [
+          "#228B22",
+          2
+        ],
+        [
+          "#3B9AB2",
+          2
+        ],
+        [
+          "#4682B4",
+          2
+        ],
+        [
+          "#333333",
+          2
+        ],
+        [
+          "#709AE1",
+          2
+        ],
+        [
+          "#040503",
+          1
+        ],
+        [
+          "#891619",
+          1
+        ],
+        [
+          "#AF353D",
+          1
+        ],
+        [
+          "#CF5057",
+          1
+        ],
+        [
+          "#EE2129",
+          1
+        ],
+        [
+          "#E7604D",
+          1
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-007",
+          "source": "顶刊美图社",
+          "title": "部分突出显示的饼图",
+          "journal": "Nature (Main)",
+          "n_lines": 128,
+          "image_primary": "tjf/tjf_007_0.png",
+          "hex_sample": [
+            "#040503",
+            "#891619",
+            "#AF353D",
+            "#CF5057",
+            "#EE2129",
+            "#E7604D",
+            "#F58667",
+            "#F7A387"
+          ],
+          "geoms": [
+            "geom_arc",
+            "geom_arc_bar",
+            "geom_tile"
+          ],
+          "packages": [
+            "dplyr",
+            "export",
+            "ggforce",
+            "ggplot2",
+            "ggpubr",
+            "ggrepel"
+          ]
+        },
+        {
+          "uid": "TJF-021",
+          "source": "顶刊美图社",
+          "title": "棒棒糖和甜甜圈图",
+          "journal": "Nature Communications",
+          "n_lines": 247,
+          "image_primary": "tjf/tjf_021_0.png",
+          "hex_sample": [
+            "#642251",
+            "#AD3B8F",
+            "#116A36",
+            "#317EC1",
+            "#13576A",
+            "#62C08D",
+            "#46C1BB",
+            "#F0545D"
+          ],
+          "geoms": [
+            "geom_arc",
+            "geom_arc_bar",
+            "geom_point",
+            "geom_segment",
+            "geom_text",
+            "geom_tile"
+          ],
+          "packages": [
+            "ggforce",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-042",
+          "source": "顶刊美图社",
+          "title": "各式各样的韦恩图",
+          "journal": "Nature (Main)",
+          "n_lines": 172,
+          "image_primary": "tjf/tjf_042_2.png",
+          "hex_sample": [
+            "#80C8CF",
+            "#FBB9C0",
+            "#FEF392",
+            "#C92027",
+            "#91C73E",
+            "#00B4C8",
+            "#F16922",
+            "#8FC7A5"
+          ],
+          "geoms": [
+            "geom_path",
+            "geom_polygon",
+            "geom_text"
+          ],
+          "packages": [
+            "RColorBrewer",
+            "VennDiagram",
+            "cowplot",
+            "eulerr",
+            "ggVennDiagram",
+            "ggplot2"
+          ]
+        },
+        {
+          "uid": "TJF-043",
+          "source": "顶刊美图社",
+          "title": "雷达图蜘蛛图",
+          "journal": "Nature (Main)",
+          "n_lines": 189,
+          "image_primary": "tjf/tjf_043_0.png",
+          "hex_sample": [
+            "#007A87",
+            "#B66065",
+            "#9083AA",
+            "#F5F5F4"
+          ],
+          "geoms": [],
+          "packages": [
+            "devtools",
+            "dplyr",
+            "ggplot2",
+            "ggradar",
+            "plotthis",
+            "scales"
+          ]
+        },
+        {
+          "uid": "TJF-071",
+          "source": "顶刊美图社",
+          "title": "旭日图",
+          "journal": "Cell (Main)",
+          "n_lines": 111,
+          "image_primary": "tjf/tjf_071_0.png",
+          "hex_sample": [
+            "#FE0000",
+            "#0000FE",
+            "#FDB515",
+            "#FF6B6B",
+            "#5DACEE",
+            "#DCDCDC",
+            "#8C5F66",
+            "#CD919D"
+          ],
+          "geoms": [],
+          "packages": [
+            "d3r",
+            "htmltools",
+            "htmlwidgets",
+            "knitr",
+            "moonBook",
+            "sunburstR"
+          ]
+        },
+        {
+          "uid": "TJF-072",
+          "source": "顶刊美图社",
+          "title": "双层嵌套的饼图+甜甜圈图",
+          "journal": "Cancer Cell",
+          "n_lines": 66,
+          "image_primary": "tjf/tjf_072_1.webp",
+          "hex_sample": [],
+          "geoms": [],
+          "packages": [
+            "moonBook",
+            "tidyverse",
+            "webr"
+          ]
+        },
+        {
+          "uid": "TJF-073",
+          "source": "顶刊美图社",
+          "title": "花瓣图（环形柱状图）",
+          "journal": "Nature (Main)",
+          "n_lines": 126,
+          "image_primary": "tjf/tjf_073_1.webp",
+          "hex_sample": [
+            "#7EABD4",
+            "#9A8EA8",
+            "#ED897D",
+            "#D89D4A",
+            "#E7DC84",
+            "#6AC17F"
+          ],
+          "geoms": [
+            "geom_col",
+            "geom_errorbar",
+            "geom_text"
+          ],
+          "packages": [
+            "Hmisc",
+            "ggforce",
+            "ggsci",
+            "patchwork",
+            "readxl",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-075",
+          "source": "顶刊美图社",
+          "title": "散点饼图",
+          "journal": "Nature (Main)",
+          "n_lines": 195,
+          "image_primary": "tjf/tjf_075_1.webp",
+          "hex_sample": [
+            "#A7C0ED",
+            "#FDA683"
+          ],
+          "geoms": [
+            "geom_cat",
+            "geom_dog",
+            "geom_label",
+            "geom_line",
+            "geom_scatterpie",
+            "geom_scatterpie_legend"
+          ],
+          "packages": [
+            "Ecdat",
+            "gganimate",
+            "ggcats",
+            "ggdogs",
+            "ggplot2",
+            "ggprism"
+          ]
+        }
+      ]
+    },
+    "组学特征与功能富集图": {
+      "total": 25,
+      "tjf": 7,
+      "plotcase": 18,
+      "pct": 6.3,
+      "avg_lines": 53.2,
+      "avg_geoms": 2.04,
+      "avg_channels": 2.08,
+      "avg_hex_when_used": 10.8,
+      "composite_rate": 52.0,
+      "polar_rate": 0.0,
+      "grid_blank_rate": 8.0,
+      "repel_rate": 16.0,
+      "code_sat_median": 0.612,
+      "code_lit_median": 0.573,
+      "pixel_stats": {
+        "n_images": 18,
+        "avg_white_ratio": 56.0,
+        "avg_chroma_ratio": 21.4,
+        "avg_sat": 47.2,
+        "avg_lit": 66.9,
+        "avg_warm_ratio": 52.8,
+        "median_aspect": 1.33
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          17
+        ],
+        [
+          "patchwork",
+          5
+        ],
+        [
+          "ggplot2",
+          4
+        ],
+        [
+          "ggrepel",
+          4
+        ],
+        [
+          "grid",
+          4
+        ],
+        [
+          "Seurat",
+          3
+        ],
+        [
+          "dplyr",
+          3
+        ],
+        [
+          "gggenomes",
+          3
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_point",
+          5
+        ],
+        [
+          "geom_text",
+          5
+        ],
+        [
+          "geom_segment",
+          4
+        ],
+        [
+          "geom_hline",
+          4
+        ],
+        [
+          "geom_text_repel",
+          4
+        ],
+        [
+          "geom_bar",
+          3
+        ],
+        [
+          "geom_bin_label",
+          3
+        ],
+        [
+          "geom_seq",
+          3
+        ]
+      ],
+      "top_stats": [
+        [
+          "Z-score / Log Normalization",
+          6
+        ],
+        [
+          "Multiple Testing Correction (FDR/BH/Bonf)",
+          2
+        ],
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          1
+        ],
+        [
+          "Differential / Enrichment (DESeq2/GSEA/GO)",
+          1
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_classic",
+          4
+        ],
+        [
+          "theme_void",
+          4
+        ],
+        [
+          "theme_bw",
+          3
+        ],
+        [
+          "theme_umap_arrows",
+          2
+        ],
+        [
+          "theme_cowplot",
+          1
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          13
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          5
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          4
+        ],
+        [
+          "ggsci Journal Palettes (NPG/Lancet/JCO/AAAS/NEJM)",
+          2
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          2
+        ]
+      ],
+      "hue_distribution": {
+        "Cyan/Teal": 23,
+        "Blue": 20,
+        "Orange": 23,
+        "Neutral/Gray": 21,
+        "Red": 24,
+        "Green": 21,
+        "Pink/Magenta": 15,
+        "Purple": 13,
+        "Yellow": 12
+      },
+      "top_hex": [
+        [
+          "#009D73",
+          1
+        ],
+        [
+          "#5BB3E4",
+          1
+        ],
+        [
+          "#E59F24",
+          1
+        ],
+        [
+          "#D65656",
+          1
+        ],
+        [
+          "#5FAB5F",
+          1
+        ],
+        [
+          "#DDB370",
+          1
+        ],
+        [
+          "#E1A99A",
+          1
+        ],
+        [
+          "#CFE6A1",
+          1
+        ],
+        [
+          "#72C3E3",
+          1
+        ],
+        [
+          "#D43B63",
+          1
+        ],
+        [
+          "#D796C3",
+          1
+        ],
+        [
+          "#9B3683",
+          1
+        ],
+        [
+          "#294B2E",
+          1
+        ],
+        [
+          "#B49267",
+          1
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-023",
+          "source": "顶刊美图社",
+          "title": "基因集富集(GSEA)图",
+          "journal": "Nature (Main)",
+          "n_lines": 41,
+          "image_primary": "tjf/tjf_023_0.png",
+          "hex_sample": [
+            "#009D73",
+            "#5BB3E4",
+            "#E59F24",
+            "#000000"
+          ],
+          "geoms": [],
+          "packages": [
+            "GseaVis"
+          ]
+        },
+        {
+          "uid": "TJF-039",
+          "source": "顶刊美图社",
+          "title": "棒棒糖图+GO富集条形图",
+          "journal": "Nature Communications",
+          "n_lines": 91,
+          "image_primary": "tjf/tjf_039_0.png",
+          "hex_sample": [
+            "#D65656",
+            "#5FAB5F",
+            "#DDB370",
+            "#E1A99A",
+            "#CFE6A1",
+            "#72C3E3",
+            "#D43B63",
+            "#D796C3"
+          ],
+          "geoms": [
+            "geom_bar",
+            "geom_point",
+            "geom_segment",
+            "geom_text"
+          ],
+          "packages": [
+            "patchwork",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-045",
+          "source": "顶刊美图社",
+          "title": "单细胞之UMAP+细胞占比图",
+          "journal": "Cell (Main)",
+          "n_lines": 70,
+          "image_primary": "tjf/tjf_045_0.png",
+          "hex_sample": [
+            "#CF9FFF",
+            "#E7C7DC",
+            "#CAA7DD",
+            "#953553",
+            "#A15891",
+            "#9C58A1",
+            "#79127F",
+            "#BF40BF"
+          ],
+          "geoms": [
+            "geom_bar"
+          ],
+          "packages": [
+            "RColorBrewer",
+            "Seurat",
+            "SeuratExtend",
+            "forcats",
+            "patchwork",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-049",
+          "source": "顶刊美图社",
+          "title": "CytoTRACE细胞分化潜能图",
+          "journal": "Cell (Main)",
+          "n_lines": 61,
+          "image_primary": "tjf/tjf_049_1.png",
+          "hex_sample": [],
+          "geoms": [],
+          "packages": [
+            "CytoTRACE2",
+            "Seurat",
+            "SeuratExtend",
+            "devtools",
+            "readr",
+            "tibble"
+          ]
+        },
+        {
+          "uid": "TJF-083",
+          "source": "顶刊美图社",
+          "title": "单细胞分化轨迹图",
+          "journal": "Cell (Main)",
+          "n_lines": 120,
+          "image_primary": "tjf/tjf_083_1.webp",
+          "hex_sample": [
+            "#CC0099",
+            "#3333FF",
+            "#32B34E",
+            "#7A00CC",
+            "#CCAAFF",
+            "#FFCC00",
+            "#0BB1DA",
+            "#FF527D"
+          ],
+          "geoms": [],
+          "packages": [
+            "Matrix",
+            "RColorBrewer",
+            "Seurat",
+            "VGAM",
+            "cowplot",
+            "dplyr"
+          ]
+        },
+        {
+          "uid": "TJF-099",
+          "source": "顶刊美图社",
+          "title": "曼哈顿图",
+          "journal": "Nature (Main)",
+          "n_lines": 88,
+          "image_primary": "tjf/tjf_099_0.png",
+          "hex_sample": [
+            "#C9273E",
+            "#6B1823",
+            "#FB9E4F",
+            "#A56936",
+            "#9DD893",
+            "#52704D",
+            "#236FAC",
+            "#133550"
+          ],
+          "geoms": [
+            "geom_hline",
+            "geom_point_rast",
+            "geom_text_repel"
+          ],
+          "packages": [
+            "ggrastr",
+            "ggrepel",
+            "patchwork",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-102",
+          "source": "顶刊美图社",
+          "title": "基因组共线性图",
+          "journal": "Nature (Main)",
+          "n_lines": 43,
+          "image_primary": "tjf/tjf_102_1.png",
+          "hex_sample": [
+            "#1F77B4",
+            "#FF7F0E",
+            "#2CA02C",
+            "#D62728",
+            "#9467BD",
+            "#8C564B",
+            "#E377C2",
+            "#7F7F7F"
+          ],
+          "geoms": [
+            "geom_bin_label",
+            "geom_link_curved",
+            "geom_seq",
+            "geom_text"
+          ],
+          "packages": [
+            "gggenomes",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "PC-lefse分析图",
+          "source": "PlotCase",
+          "title": "lefse分析图",
+          "journal": "Other / Unspecified",
+          "n_lines": 39,
+          "image_primary": "plotcase/pc_014.png",
+          "hex_sample": [],
+          "geoms": [],
+          "packages": [
+            "ggsci",
+            "magrittr",
+            "microeco",
+            "pacman",
+            "tidyverse"
+          ]
+        }
+      ]
+    },
+    "火山图与差异散点图": {
+      "total": 22,
+      "tjf": 10,
+      "plotcase": 12,
+      "pct": 5.5,
+      "avg_lines": 93.8,
+      "avg_geoms": 3.14,
+      "avg_channels": 3.5,
+      "avg_hex_when_used": 8.0,
+      "composite_rate": 77.3,
+      "polar_rate": 9.1,
+      "grid_blank_rate": 31.8,
+      "repel_rate": 63.6,
+      "code_sat_median": 0.656,
+      "code_lit_median": 0.537,
+      "pixel_stats": {
+        "n_images": 12,
+        "avg_white_ratio": 62.5,
+        "avg_chroma_ratio": 14.1,
+        "avg_sat": 49.7,
+        "avg_lit": 75.3,
+        "avg_warm_ratio": 57.9,
+        "median_aspect": 1.12
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          17
+        ],
+        [
+          "ggrepel",
+          14
+        ],
+        [
+          "readxl",
+          6
+        ],
+        [
+          "dplyr",
+          5
+        ],
+        [
+          "devtools",
+          4
+        ],
+        [
+          "ggplot2",
+          3
+        ],
+        [
+          "grid",
+          3
+        ],
+        [
+          "ggtext",
+          3
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_point",
+          13
+        ],
+        [
+          "geom_text_repel",
+          13
+        ],
+        [
+          "geom_hline",
+          9
+        ],
+        [
+          "geom_vline",
+          8
+        ],
+        [
+          "geom_rect",
+          4
+        ],
+        [
+          "geom_segment",
+          3
+        ],
+        [
+          "geom_jitter",
+          3
+        ],
+        [
+          "geom_text",
+          3
+        ]
+      ],
+      "top_stats": [
+        [
+          "Z-score / Log Normalization",
+          12
+        ],
+        [
+          "Multiple Testing Correction (FDR/BH/Bonf)",
+          6
+        ],
+        [
+          "Differential / Enrichment (DESeq2/GSEA/GO)",
+          2
+        ],
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          2
+        ],
+        [
+          "Wilcoxon / Mann-Whitney",
+          1
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_classic",
+          10
+        ],
+        [
+          "theme_test",
+          3
+        ],
+        [
+          "theme_minimal",
+          2
+        ],
+        [
+          "theme_void",
+          2
+        ],
+        [
+          "theme_bw",
+          1
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          14
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          6
+        ],
+        [
+          "ggsci Journal Palettes (NPG/Lancet/JCO/AAAS/NEJM)",
+          1
+        ],
+        [
+          "Viridis Family (viridis/magma/plasma/turbo)",
+          1
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          1
+        ]
+      ],
+      "hue_distribution": {
+        "Blue": 23,
+        "Red": 24,
+        "Orange": 24,
+        "Neutral/Gray": 20,
+        "Cyan/Teal": 20,
+        "Green": 12,
+        "Pink/Magenta": 10,
+        "Yellow": 10,
+        "Purple": 9
+      },
+      "top_hex": [
+        [
+          "#111111",
+          2
+        ],
+        [
+          "#BF812D",
+          2
+        ],
+        [
+          "#35978F",
+          2
+        ],
+        [
+          "#F3E4CD",
+          2
+        ],
+        [
+          "#C3EAE7",
+          2
+        ],
+        [
+          "#E6E7FC",
+          1
+        ],
+        [
+          "#FFE5E6",
+          1
+        ],
+        [
+          "#AD6D6F",
+          1
+        ],
+        [
+          "#FAA500",
+          1
+        ],
+        [
+          "#C4C4C4",
+          1
+        ],
+        [
+          "#15F6F8",
+          1
+        ],
+        [
+          "#8C85EC",
+          1
+        ],
+        [
+          "#E18A89",
+          1
+        ],
+        [
+          "#F05F63",
+          1
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-005",
+          "source": "顶刊美图社",
+          "title": "差异基因火山图",
+          "journal": "Science (Main)",
+          "n_lines": 157,
+          "image_primary": "tjf/tjf_005_0.png",
+          "hex_sample": [
+            "#E6E7FC",
+            "#FFE5E6",
+            "#AD6D6F",
+            "#FAA500",
+            "#C4C4C4",
+            "#15F6F8",
+            "#8C85EC",
+            "#E18A89"
+          ],
+          "geoms": [
+            "geom_hline",
+            "geom_label_repel",
+            "geom_point",
+            "geom_rect",
+            "geom_segment",
+            "geom_vline"
+          ],
+          "packages": [
+            "dplyr",
+            "ggplot2",
+            "ggrepel"
+          ]
+        },
+        {
+          "uid": "TJF-010",
+          "source": "顶刊美图社",
+          "title": "多组比较火山图",
+          "journal": "Cell (Main)",
+          "n_lines": 100,
+          "image_primary": "tjf/tjf_010_0.png",
+          "hex_sample": [
+            "#F05F63",
+            "#2F3084",
+            "#76A5D9",
+            "#43A8A8",
+            "#3C75A9",
+            "#197638",
+            "#A54496",
+            "#F8A213"
+          ],
+          "geoms": [
+            "geom_col",
+            "geom_jitter",
+            "geom_text",
+            "geom_text_repel",
+            "geom_tile"
+          ],
+          "packages": [
+            "dplyr",
+            "ggnewscale",
+            "ggplot2",
+            "ggrepel"
+          ]
+        },
+        {
+          "uid": "TJF-018",
+          "source": "顶刊美图社",
+          "title": "FC-FC散点图（变异火山图）",
+          "journal": "Science (Main)",
+          "n_lines": 119,
+          "image_primary": "tjf/tjf_018_1.png",
+          "hex_sample": [
+            "#F80000",
+            "#0080BB",
+            "#00B137"
+          ],
+          "geoms": [
+            "geom_hline",
+            "geom_point",
+            "geom_text_repel"
+          ],
+          "packages": [
+            "ggrepel",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-057",
+          "source": "顶刊美图社",
+          "title": "多分组环状火山图",
+          "journal": "Nature Communications",
+          "n_lines": 89,
+          "image_primary": "tjf/tjf_057_0.png",
+          "hex_sample": [
+            "#3F4587",
+            "#8562AA",
+            "#EC8561",
+            "#B97CB5",
+            "#D43046",
+            "#F0592B",
+            "#ED4A96",
+            "#593C97"
+          ],
+          "geoms": [],
+          "packages": [
+            "corrplot",
+            "devtools",
+            "readxl",
+            "scRNAtoolVis"
+          ]
+        },
+        {
+          "uid": "TJF-059",
+          "source": "顶刊美图社",
+          "title": "基因聚类富集注释热图",
+          "journal": "Nature Communications",
+          "n_lines": 254,
+          "image_primary": "tjf/tjf_059_0.png",
+          "hex_sample": [
+            "#C147E9",
+            "#FF7000",
+            "#54B435",
+            "#31C6D4",
+            "#D9CB50",
+            "#A555EC",
+            "#EEEEEE",
+            "#FF597B"
+          ],
+          "geoms": [],
+          "packages": [
+            "ClusterGVis",
+            "ComplexHeatmap",
+            "Seurat",
+            "devtools",
+            "dplyr",
+            "ggsci"
+          ]
+        },
+        {
+          "uid": "TJF-063",
+          "source": "顶刊美图社",
+          "title": "通路富集网络图",
+          "journal": "Nature (Main)",
+          "n_lines": 45,
+          "image_primary": "tjf/tjf_063_0.webp",
+          "hex_sample": [],
+          "geoms": [],
+          "packages": [
+            "DOSE",
+            "aPEAR",
+            "clusterProfiler",
+            "devtools",
+            "ggplot2",
+            "org.Hs.eg.db"
+          ]
+        },
+        {
+          "uid": "TJF-087",
+          "source": "顶刊美图社",
+          "title": "基因集富集排序气泡图",
+          "journal": "Science (Main)",
+          "n_lines": 111,
+          "image_primary": "tjf/tjf_087_0.png",
+          "hex_sample": [
+            "#FF00FE",
+            "#FFC000",
+            "#E5E5FF"
+          ],
+          "geoms": [
+            "geom_point",
+            "geom_text_repel"
+          ],
+          "packages": [
+            "clusterProfiler",
+            "ggnewscale",
+            "ggrepel",
+            "msigdbr",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-088",
+          "source": "顶刊美图社",
+          "title": "FC-FC散点气泡图",
+          "journal": "Science (Main)",
+          "n_lines": 70,
+          "image_primary": "tjf/tjf_088_1.png",
+          "hex_sample": [
+            "#FF2803",
+            "#0434FF",
+            "#DBC2A2"
+          ],
+          "geoms": [
+            "geom_hline",
+            "geom_point",
+            "geom_text_repel",
+            "geom_vline"
+          ],
+          "packages": [
+            "ggrepel",
+            "tidyverse"
+          ]
+        }
+      ]
+    },
+    "临床结局与疗效评估图": {
+      "total": 22,
+      "tjf": 12,
+      "plotcase": 10,
+      "pct": 5.5,
+      "avg_lines": 141.5,
+      "avg_geoms": 2.14,
+      "avg_channels": 2.59,
+      "avg_hex_when_used": 8.2,
+      "composite_rate": 59.1,
+      "polar_rate": 0.0,
+      "grid_blank_rate": 22.7,
+      "repel_rate": 9.1,
+      "code_sat_median": 0.712,
+      "code_lit_median": 0.535,
+      "pixel_stats": {
+        "n_images": 10,
+        "avg_white_ratio": 53.9,
+        "avg_chroma_ratio": 14.0,
+        "avg_sat": 45.4,
+        "avg_lit": 72.4,
+        "avg_warm_ratio": 41.0,
+        "median_aspect": 1.4
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          15
+        ],
+        [
+          "survival",
+          5
+        ],
+        [
+          "ggplot2",
+          5
+        ],
+        [
+          "patchwork",
+          4
+        ],
+        [
+          "grid",
+          4
+        ],
+        [
+          "ggnewscale",
+          4
+        ],
+        [
+          "readxl",
+          3
+        ],
+        [
+          "scales",
+          3
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_point",
+          10
+        ],
+        [
+          "geom_tile",
+          6
+        ],
+        [
+          "geom_text",
+          5
+        ],
+        [
+          "geom_segment",
+          4
+        ],
+        [
+          "geom_hline",
+          4
+        ],
+        [
+          "geom_rect",
+          4
+        ],
+        [
+          "geom_col",
+          3
+        ],
+        [
+          "geom_line",
+          3
+        ]
+      ],
+      "top_stats": [
+        [
+          "Survival / Cox PH",
+          5
+        ],
+        [
+          "Regression / Smoothing (LM/LOESS/GAM)",
+          2
+        ],
+        [
+          "ROC / AUC / DCA",
+          2
+        ],
+        [
+          "Wilcoxon / Mann-Whitney",
+          1
+        ],
+        [
+          "t-test",
+          1
+        ],
+        [
+          "Z-score / Log Normalization",
+          1
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_classic",
+          9
+        ],
+        [
+          "theme_bw",
+          3
+        ],
+        [
+          "theme_risktable_default",
+          1
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          14
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          3
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          2
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          1
+        ]
+      ],
+      "hue_distribution": {
+        "Red": 20,
+        "Blue": 34,
+        "Orange": 16,
+        "Green": 14,
+        "Purple": 7,
+        "Cyan/Teal": 18,
+        "Neutral/Gray": 19,
+        "Pink/Magenta": 7,
+        "Yellow": 5
+      },
+      "top_hex": [
+        [
+          "#009FC3",
+          2
+        ],
+        [
+          "#B30437",
+          2
+        ],
+        [
+          "#8FD2C4",
+          2
+        ],
+        [
+          "#9BC1DD",
+          2
+        ],
+        [
+          "#FDC583",
+          2
+        ],
+        [
+          "#333333",
+          2
+        ],
+        [
+          "#444444",
+          2
+        ],
+        [
+          "#E22127",
+          1
+        ],
+        [
+          "#3880BB",
+          1
+        ],
+        [
+          "#F57F23",
+          1
+        ],
+        [
+          "#A4CEE4",
+          1
+        ],
+        [
+          "#4D3D98",
+          1
+        ],
+        [
+          "#99D092",
+          1
+        ],
+        [
+          "#4DB049",
+          1
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-008",
+          "source": "顶刊美图社",
+          "title": "基因突变全景瀑布图",
+          "journal": "Nature (Main)",
+          "n_lines": 123,
+          "image_primary": "tjf/tjf_008_0.png",
+          "hex_sample": [
+            "#E22127",
+            "#3880BB",
+            "#F57F23",
+            "#A4CEE4",
+            "#4D3D98",
+            "#99D092",
+            "#4DB049",
+            "#984E9F"
+          ],
+          "geoms": [
+            "geom_bar"
+          ],
+          "packages": [
+            "ComplexHeatmap",
+            "reshape2",
+            "stringr",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-020",
+          "source": "顶刊美图社",
+          "title": "生存曲线",
+          "journal": "Nature Medicine",
+          "n_lines": 197,
+          "image_primary": "tjf/tjf_020_0.png",
+          "hex_sample": [
+            "#E05133",
+            "#4877B9",
+            "#2D5662",
+            "#F7931D",
+            "#DCDDDF",
+            "#009FC3",
+            "#B30437"
+          ],
+          "geoms": [
+            "geom_segment",
+            "geom_table"
+          ],
+          "packages": [
+            "ggpp",
+            "ggsurvfit",
+            "patchwork",
+            "survival"
+          ]
+        },
+        {
+          "uid": "TJF-028",
+          "source": "顶刊美图社",
+          "title": "泳道图",
+          "journal": "Nature (Main)",
+          "n_lines": 106,
+          "image_primary": "tjf/tjf_028_0.png",
+          "hex_sample": [
+            "#9DD1DE",
+            "#68AF78",
+            "#006632",
+            "#FCD428",
+            "#75C8BB",
+            "#E57164",
+            "#61AAD1",
+            "#005CA2"
+          ],
+          "geoms": [
+            "geom_point",
+            "geom_segment",
+            "geom_tile"
+          ],
+          "packages": [
+            "aplot",
+            "dplyr",
+            "ggplot2",
+            "readxl",
+            "reshape2"
+          ]
+        },
+        {
+          "uid": "TJF-029",
+          "source": "顶刊美图社",
+          "title": "Table1",
+          "journal": "Other / Unspecified",
+          "n_lines": 107,
+          "image_primary": "tjf/tjf_029_0.png",
+          "hex_sample": [],
+          "geoms": [],
+          "packages": [
+            "MatchIt",
+            "flextable",
+            "table1"
+          ]
+        },
+        {
+          "uid": "TJF-036",
+          "source": "顶刊美图社",
+          "title": "亚组分析森林图",
+          "journal": "Other / Unspecified",
+          "n_lines": 97,
+          "image_primary": "tjf/tjf_036_0.png",
+          "hex_sample": [],
+          "geoms": [],
+          "packages": [
+            "forestploter",
+            "ggplot2",
+            "ggsurvfit",
+            "grid",
+            "jstable",
+            "survival"
+          ]
+        },
+        {
+          "uid": "TJF-037",
+          "source": "顶刊美图社",
+          "title": "瀑布图",
+          "journal": "Cell (Main)",
+          "n_lines": 61,
+          "image_primary": "tjf/tjf_037_0.png",
+          "hex_sample": [
+            "#9BD5E7",
+            "#C8E0B4",
+            "#FAB79B",
+            "#01539E"
+          ],
+          "geoms": [
+            "geom_col",
+            "geom_hline",
+            "geom_point"
+          ],
+          "packages": [
+            "showtext",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-038",
+          "source": "顶刊美图社",
+          "title": "泳道图",
+          "journal": "Cell (Main)",
+          "n_lines": 87,
+          "image_primary": "tjf/tjf_038_0.png",
+          "hex_sample": [
+            "#B30437",
+            "#006F3C",
+            "#009FC3",
+            "#6CB43F",
+            "#E1A4A0",
+            "#9EADD4",
+            "#92BEA7"
+          ],
+          "geoms": [
+            "geom_col",
+            "geom_point"
+          ],
+          "packages": [
+            "readxl",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-041",
+          "source": "顶刊美图社",
+          "title": "逻辑回归模型+ROC曲线",
+          "journal": "Nature Communications",
+          "n_lines": 332,
+          "image_primary": "tjf/tjf_041_0.png",
+          "hex_sample": [
+            "#218380",
+            "#B5179E",
+            "#F88C1A",
+            "#EE2C39",
+            "#00B2EC",
+            "#3FB349"
+          ],
+          "geoms": [
+            "geom_line"
+          ],
+          "packages": [
+            "binom",
+            "pROC",
+            "tidyverse"
+          ]
+        }
+      ]
+    },
+    "空间地理、解剖与三维图": {
+      "total": 21,
+      "tjf": 8,
+      "plotcase": 13,
+      "pct": 5.3,
+      "avg_lines": 93.8,
+      "avg_geoms": 2.62,
+      "avg_channels": 2.95,
+      "avg_hex_when_used": 5.7,
+      "composite_rate": 66.7,
+      "polar_rate": 4.8,
+      "grid_blank_rate": 9.5,
+      "repel_rate": 4.8,
+      "code_sat_median": 0.608,
+      "code_lit_median": 0.615,
+      "pixel_stats": {
+        "n_images": 13,
+        "avg_white_ratio": 61.5,
+        "avg_chroma_ratio": 16.0,
+        "avg_sat": 54.3,
+        "avg_lit": 71.9,
+        "avg_warm_ratio": 40.2,
+        "median_aspect": 1.31
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          14
+        ],
+        [
+          "sf",
+          12
+        ],
+        [
+          "ggplot2",
+          6
+        ],
+        [
+          "patchwork",
+          5
+        ],
+        [
+          "ggspatial",
+          5
+        ],
+        [
+          "rnaturalearth",
+          5
+        ],
+        [
+          "terra",
+          4
+        ],
+        [
+          "dplyr",
+          3
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_sf",
+          11
+        ],
+        [
+          "geom_point",
+          8
+        ],
+        [
+          "geom_polygon",
+          5
+        ],
+        [
+          "geom_sf_text",
+          3
+        ],
+        [
+          "geom_text",
+          3
+        ],
+        [
+          "geom_curve",
+          2
+        ],
+        [
+          "geom_rect",
+          2
+        ],
+        [
+          "geom_scatterpie",
+          2
+        ]
+      ],
+      "top_stats": [
+        [
+          "Regression / Smoothing (LM/LOESS/GAM)",
+          1
+        ],
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          1
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_void",
+          11
+        ],
+        [
+          "theme_classic",
+          2
+        ],
+        [
+          "theme_bw",
+          2
+        ],
+        [
+          "theme_test",
+          2
+        ],
+        [
+          "theme_classic_ge",
+          1
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          8
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          2
+        ],
+        [
+          "Continuous Gradient (gradient/gradient2/gradientn)",
+          2
+        ],
+        [
+          "Viridis Family (viridis/magma/plasma/turbo)",
+          1
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          1
+        ]
+      ],
+      "hue_distribution": {
+        "Purple": 3,
+        "Yellow": 5,
+        "Pink/Magenta": 7,
+        "Green": 9,
+        "Red": 9,
+        "Orange": 14,
+        "Blue": 19,
+        "Neutral/Gray": 10,
+        "Cyan/Teal": 10
+      },
+      "top_hex": [
+        [
+          "#440154",
+          1
+        ],
+        [
+          "#F7DB99",
+          1
+        ],
+        [
+          "#C19FBA",
+          1
+        ],
+        [
+          "#B4CD6C",
+          1
+        ],
+        [
+          "#FCC7CD",
+          1
+        ],
+        [
+          "#843E3A",
+          1
+        ],
+        [
+          "#E8CA92",
+          1
+        ],
+        [
+          "#3081BC",
+          1
+        ],
+        [
+          "#3A3B7B",
+          1
+        ],
+        [
+          "#9E9BCC",
+          1
+        ],
+        [
+          "#647B38",
+          1
+        ],
+        [
+          "#636363",
+          1
+        ],
+        [
+          "#33A254",
+          1
+        ],
+        [
+          "#F68C42",
+          1
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-011",
+          "source": "顶刊美图社",
+          "title": "组织器官解剖图",
+          "journal": "Nature (Main)",
+          "n_lines": 147,
+          "image_primary": "tjf/tjf_011_0.png",
+          "hex_sample": [
+            "#440154",
+            "#F7DB99",
+            "#C19FBA",
+            "#B4CD6C",
+            "#FCC7CD",
+            "#843E3A",
+            "#E8CA92",
+            "#3081BC"
+          ],
+          "geoms": [
+            "geom_point"
+          ],
+          "packages": [
+            "dplyr",
+            "gganatogram",
+            "ggplot2",
+            "ggpolypath",
+            "gridExtra",
+            "patchwork"
+          ]
+        },
+        {
+          "uid": "TJF-031",
+          "source": "顶刊美图社",
+          "title": "局部放大图",
+          "journal": "Nature (Main)",
+          "n_lines": 93,
+          "image_primary": "tjf/tjf_031_0.png",
+          "hex_sample": [
+            "#D8B4E2",
+            "#D62728",
+            "#5FC8D1"
+          ],
+          "geoms": [
+            "geom_density2d_filled",
+            "geom_histogram_theme",
+            "geom_magnify",
+            "geom_point",
+            "geom_sf"
+          ],
+          "packages": [
+            "elementalist",
+            "ggessentials",
+            "ggfx",
+            "ggmagnify",
+            "ggplot2",
+            "sf"
+          ]
+        },
+        {
+          "uid": "TJF-032",
+          "source": "顶刊美图社",
+          "title": "多分组火山图",
+          "journal": "Nature (Main)",
+          "n_lines": 129,
+          "image_primary": "tjf/tjf_032_0.png",
+          "hex_sample": [
+            "#3ACF4A"
+          ],
+          "geoms": [
+            "geom_jitter",
+            "geom_point",
+            "geom_point_rast",
+            "geom_sf",
+            "geom_text_repel"
+          ],
+          "packages": [
+            "ggplot2",
+            "ggrastr",
+            "ggrepel",
+            "maps",
+            "patchwork",
+            "sf"
+          ]
+        },
+        {
+          "uid": "TJF-056",
+          "source": "顶刊美图社",
+          "title": "三维散点图",
+          "journal": "Nature (Main)",
+          "n_lines": 312,
+          "image_primary": "tjf/tjf_056_0.png",
+          "hex_sample": [
+            "#BD0200",
+            "#477AAB",
+            "#F19149",
+            "#AFC7E9",
+            "#1B9E77",
+            "#D95F02",
+            "#7570B3",
+            "#0072B2"
+          ],
+          "geoms": [],
+          "packages": [
+            "plot3D",
+            "plot3Drgl"
+          ]
+        },
+        {
+          "uid": "TJF-058",
+          "source": "顶刊美图社",
+          "title": "气泡网络地图",
+          "journal": "Nature (Main)",
+          "n_lines": 163,
+          "image_primary": "tjf/tjf_058_1.png",
+          "hex_sample": [
+            "#590059"
+          ],
+          "geoms": [],
+          "packages": []
+        },
+        {
+          "uid": "TJF-080",
+          "source": "顶刊美图社",
+          "title": "传播流向扩散地图",
+          "journal": "Nature (Main)",
+          "n_lines": 88,
+          "image_primary": "tjf/tjf_080_1.webp",
+          "hex_sample": [],
+          "geoms": [
+            "geom_curve",
+            "geom_sf",
+            "geom_sf_text"
+          ],
+          "packages": [
+            "bangladesh",
+            "dplyr",
+            "readr",
+            "sf",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-100",
+          "source": "顶刊美图社",
+          "title": "样本分布地图",
+          "journal": "Nature (Main)",
+          "n_lines": 103,
+          "image_primary": "tjf/tjf_100_1.png",
+          "hex_sample": [
+            "#0879B5",
+            "#FFD900"
+          ],
+          "geoms": [
+            "geom_sf",
+            "geom_sf_text",
+            "geom_star"
+          ],
+          "packages": [
+            "ggspatial",
+            "ggstar",
+            "scales",
+            "sf",
+            "stars",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-101",
+          "source": "顶刊美图社",
+          "title": "采样地图+密度图",
+          "journal": "Nature (Main)",
+          "n_lines": 104,
+          "image_primary": "tjf/tjf_101_0.png",
+          "hex_sample": [
+            "#CE5B97",
+            "#72B7B6",
+            "#D985B2"
+          ],
+          "geoms": [
+            "geom_density",
+            "geom_hline",
+            "geom_point",
+            "geom_sf",
+            "geom_vline"
+          ],
+          "packages": [
+            "patchwork",
+            "rnaturalearth",
+            "sf",
+            "tidyverse"
+          ]
+        }
+      ]
+    },
+    "时序演化与趋势曲线图": {
+      "total": 16,
+      "tjf": 3,
+      "plotcase": 13,
+      "pct": 4.0,
+      "avg_lines": 52.9,
+      "avg_geoms": 2.56,
+      "avg_channels": 3.38,
+      "avg_hex_when_used": 7.3,
+      "composite_rate": 100.0,
+      "polar_rate": 6.2,
+      "grid_blank_rate": 31.2,
+      "repel_rate": 0.0,
+      "code_sat_median": 0.575,
+      "code_lit_median": 0.679,
+      "pixel_stats": {
+        "n_images": 13,
+        "avg_white_ratio": 57.8,
+        "avg_chroma_ratio": 20.3,
+        "avg_sat": 46.5,
+        "avg_lit": 76.0,
+        "avg_warm_ratio": 37.6,
+        "median_aspect": 1.52
+      },
+      "top_packages": [
+        [
+          "tidyverse",
+          12
+        ],
+        [
+          "ggplot2",
+          5
+        ],
+        [
+          "grid",
+          4
+        ],
+        [
+          "scales",
+          4
+        ],
+        [
+          "ggstream",
+          3
+        ],
+        [
+          "readxl",
+          2
+        ],
+        [
+          "patchwork",
+          2
+        ],
+        [
+          "RColorBrewer",
+          2
+        ]
+      ],
+      "top_geoms": [
+        [
+          "geom_text",
+          8
+        ],
+        [
+          "geom_point",
+          8
+        ],
+        [
+          "geom_segment",
+          7
+        ],
+        [
+          "geom_hline",
+          3
+        ],
+        [
+          "geom_line",
+          3
+        ],
+        [
+          "geom_stream",
+          2
+        ],
+        [
+          "geom_path",
+          2
+        ],
+        [
+          "geom_area",
+          2
+        ]
+      ],
+      "top_stats": [
+        [
+          "Summary Stats (mean/median/SE/SD)",
+          1
+        ]
+      ],
+      "top_themes": [
+        [
+          "theme_void",
+          7
+        ],
+        [
+          "theme_classic",
+          2
+        ],
+        [
+          "theme_prism",
+          1
+        ],
+        [
+          "theme_test",
+          1
+        ],
+        [
+          "theme_bw",
+          1
+        ]
+      ],
+      "top_palettes": [
+        [
+          "Manual Custom HEX (scale_*_manual / c('#...'))",
+          11
+        ],
+        [
+          "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+          3
+        ],
+        [
+          "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+          3
+        ],
+        [
+          "Viridis Family (viridis/magma/plasma/turbo)",
+          1
+        ],
+        [
+          "ggsci Journal Palettes (NPG/Lancet/JCO/AAAS/NEJM)",
+          1
+        ]
+      ],
+      "hue_distribution": {
+        "Cyan/Teal": 16,
+        "Red": 12,
+        "Pink/Magenta": 6,
+        "Blue": 16,
+        "Neutral/Gray": 11,
+        "Orange": 15,
+        "Green": 8,
+        "Yellow": 7,
+        "Purple": 4
+      },
+      "top_hex": [
+        [
+          "#008F83",
+          1
+        ],
+        [
+          "#F27267",
+          1
+        ],
+        [
+          "#895280",
+          1
+        ],
+        [
+          "#2D314F",
+          1
+        ],
+        [
+          "#5E6870",
+          1
+        ],
+        [
+          "#DD3233",
+          1
+        ],
+        [
+          "#8FD2C4",
+          1
+        ],
+        [
+          "#9BC1DD",
+          1
+        ],
+        [
+          "#FDC583",
+          1
+        ],
+        [
+          "#709AE1",
+          1
+        ],
+        [
+          "#0C8090",
+          1
+        ],
+        [
+          "#EAA478",
+          1
+        ],
+        [
+          "#78AECB",
+          1
+        ],
+        [
+          "#639FB0",
+          1
+        ]
+      ],
+      "sample_cases": [
+        {
+          "uid": "TJF-033",
+          "source": "顶刊美图社",
+          "title": "风车图",
+          "journal": "Nature (Main)",
+          "n_lines": 64,
+          "image_primary": "tjf/tjf_033_1.png",
+          "hex_sample": [
+            "#008F83",
+            "#F27267",
+            "#895280",
+            "#2D314F",
+            "#5E6870",
+            "#DD3233"
+          ],
+          "geoms": [
+            "geom_hline",
+            "geom_segment",
+            "geom_text"
+          ],
+          "packages": [
+            "readxl",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-052",
+          "source": "顶刊美图社",
+          "title": "蜘蛛图",
+          "journal": "Nature (Main)",
+          "n_lines": 69,
+          "image_primary": "tjf/tjf_052_0.png",
+          "hex_sample": [
+            "#8FD2C4",
+            "#9BC1DD",
+            "#FDC583"
+          ],
+          "geoms": [
+            "geom_hline",
+            "geom_line",
+            "geom_point"
+          ],
+          "packages": [
+            "patchwork",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "TJF-079",
+          "source": "顶刊美图社",
+          "title": "时间序列堆叠面积图",
+          "journal": "Nature (Main)",
+          "n_lines": 73,
+          "image_primary": "tjf/tjf_079_2.webp",
+          "hex_sample": [],
+          "geoms": [
+            "geom_stream"
+          ],
+          "packages": [
+            "RColorBrewer",
+            "ggstream",
+            "readr",
+            "tidyverse",
+            "viridis"
+          ]
+        },
+        {
+          "uid": "PC-多组间配对连线图",
+          "source": "PlotCase",
+          "title": "多组间配对连线图",
+          "journal": "Other / Unspecified",
+          "n_lines": 80,
+          "image_primary": "plotcase/pc_022.png",
+          "hex_sample": [
+            "#709AE1"
+          ],
+          "geoms": [
+            "geom_line",
+            "geom_point",
+            "geom_text",
+            "geom_vline"
+          ],
+          "packages": [
+            "ggtext",
+            "grid",
+            "scales",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "PC-功能类别双列排名连线图",
+          "source": "PlotCase",
+          "title": "功能类别双列排名连线图",
+          "journal": "Nature Communications",
+          "n_lines": 36,
+          "image_primary": "plotcase/pc_024.png",
+          "hex_sample": [
+            "#0C8090",
+            "#EAA478"
+          ],
+          "geoms": [
+            "geom_path",
+            "geom_point",
+            "geom_text"
+          ],
+          "packages": [
+            "ggplot2",
+            "grid"
+          ]
+        },
+        {
+          "uid": "PC-组织特异蛋白衰老变化环形关联图",
+          "source": "PlotCase",
+          "title": "组织特异蛋白衰老变化环形关联图",
+          "journal": "Other / Unspecified",
+          "n_lines": 57,
+          "image_primary": "plotcase/pc_026.png",
+          "hex_sample": [
+            "#78AECB",
+            "#639FB0",
+            "#98C7A5",
+            "#83C180",
+            "#B2A4A5",
+            "#EC8D63",
+            "#CFC397",
+            "#F6B279"
+          ],
+          "geoms": [
+            "geom_path",
+            "geom_point",
+            "geom_rect",
+            "geom_segment",
+            "geom_text"
+          ],
+          "packages": [
+            "dplyr",
+            "ggplot2",
+            "grid"
+          ]
+        },
+        {
+          "uid": "PC-ggplot2绘制误差线点图",
+          "source": "PlotCase",
+          "title": "ggplot2绘制误差线点图",
+          "journal": "Other / Unspecified",
+          "n_lines": 40,
+          "image_primary": "plotcase/pc_045.png",
+          "hex_sample": [
+            "#35627F",
+            "#E5E5E5"
+          ],
+          "geoms": [
+            "geom_errorbar",
+            "geom_line",
+            "geom_point"
+          ],
+          "packages": [
+            "ggprism",
+            "ggsci",
+            "tidyverse"
+          ]
+        },
+        {
+          "uid": "PC-堆砌流动面积图",
+          "source": "PlotCase",
+          "title": "堆砌流动面积图",
+          "journal": "Cell (Main)",
+          "n_lines": 37,
+          "image_primary": "plotcase/pc_065.png",
+          "hex_sample": [],
+          "geoms": [
+            "geom_stream",
+            "geom_stream_label"
+          ],
+          "packages": [
+            "ggh4x",
+            "ggstream",
+            "readxl",
+            "tidyverse"
+          ]
+        }
+      ]
+    }
+  },
+  "global_top_packages": [
+    [
+      "tidyverse",
+      295
+    ],
+    [
+      "patchwork",
+      78
+    ],
+    [
+      "ggplot2",
+      77
+    ],
+    [
+      "grid",
+      69
+    ],
+    [
+      "dplyr",
+      60
+    ],
+    [
+      "RColorBrewer",
+      56
+    ],
+    [
+      "readxl",
+      56
+    ],
+    [
+      "ggtext",
+      47
+    ],
+    [
+      "scales",
+      41
+    ],
+    [
+      "circlize",
+      34
+    ],
+    [
+      "ggnewscale",
+      34
+    ],
+    [
+      "cowplot",
+      32
+    ],
+    [
+      "ggrepel",
+      31
+    ],
+    [
+      "ComplexHeatmap",
+      30
+    ],
+    [
+      "ggpubr",
+      29
+    ],
+    [
+      "ggraph",
+      25
+    ],
+    [
+      "ggtree",
+      25
+    ],
+    [
+      "igraph",
+      23
+    ],
+    [
+      "ggforce",
+      22
+    ],
+    [
+      "legendry",
+      20
+    ],
+    [
+      "magrittr",
+      20
+    ],
+    [
+      "ape",
+      19
+    ],
+    [
+      "ggh4x",
+      18
+    ],
+    [
+      "tibble",
+      17
+    ],
+    [
+      "geomtextpath",
+      16
+    ],
+    [
+      "tidyr",
+      15
+    ],
+    [
+      "reshape2",
+      13
+    ],
+    [
+      "ggsci",
+      13
+    ],
+    [
+      "rstatix",
+      12
+    ],
+    [
+      "sf",
+      12
+    ]
+  ],
+  "global_top_geoms": [
+    [
+      "geom_point",
+      144
+    ],
+    [
+      "geom_text",
+      116
+    ],
+    [
+      "geom_tile",
+      51
+    ],
+    [
+      "geom_segment",
+      47
+    ],
+    [
+      "geom_hline",
+      41
+    ],
+    [
+      "geom_col",
+      39
+    ],
+    [
+      "geom_vline",
+      36
+    ],
+    [
+      "geom_rect",
+      32
+    ],
+    [
+      "geom_text_repel",
+      23
+    ],
+    [
+      "geom_line",
+      23
+    ],
+    [
+      "geom_polygon",
+      23
+    ],
+    [
+      "geom_node_point",
+      20
+    ],
+    [
+      "geom_bar",
+      19
+    ],
+    [
+      "geom_boxplot",
+      18
+    ],
+    [
+      "geom_node_text",
+      16
+    ],
+    [
+      "geom_errorbar",
+      15
+    ],
+    [
+      "geom_textpath",
+      15
+    ],
+    [
+      "geom_path",
+      13
+    ],
+    [
+      "geom_jitter",
+      11
+    ],
+    [
+      "geom_sf",
+      11
+    ],
+    [
+      "geom_fruit",
+      10
+    ],
+    [
+      "geom_edge_link",
+      10
+    ],
+    [
+      "geom_arc_bar",
+      9
+    ],
+    [
+      "geom_tiplab",
+      9
+    ],
+    [
+      "geom_stratum",
+      8
+    ],
+    [
+      "geom_violin",
+      7
+    ],
+    [
+      "geom_label",
+      7
+    ],
+    [
+      "geom_curve",
+      7
+    ],
+    [
+      "geom_sankeyedge",
+      7
+    ],
+    [
+      "geom_sankeynode",
+      7
+    ]
+  ],
+  "global_top_stats": [
+    [
+      "stat_summary",
+      12
+    ],
+    [
+      "stat_pvalue_manual",
+      9
+    ],
+    [
+      "stat_compare_means",
+      5
+    ],
+    [
+      "stat_boxplot",
+      5
+    ],
+    [
+      "stat_cor",
+      4
+    ],
+    [
+      "stat_ellipse",
+      4
+    ],
+    [
+      "stat_regline_equation",
+      2
+    ],
+    [
+      "stat_density_2d",
+      1
+    ],
+    [
+      "stat_smooth",
+      1
+    ],
+    [
+      "stat_bspline",
+      1
+    ],
+    [
+      "stat_pie",
+      1
+    ],
+    [
+      "stat_poly_eq",
+      1
+    ],
+    [
+      "stat_ecdf",
+      1
+    ],
+    [
+      "stat_halfeye",
+      1
+    ]
+  ],
+  "global_top_themes": [
+    [
+      "theme_void",
+      114
+    ],
+    [
+      "theme_classic",
+      78
+    ],
+    [
+      "theme_bw",
+      35
+    ],
+    [
+      "theme_test",
+      35
+    ],
+    [
+      "theme_minimal",
+      15
+    ],
+    [
+      "theme_prism",
+      5
+    ],
+    [
+      "theme_graph",
+      3
+    ],
+    [
+      "theme_no_axes",
+      2
+    ],
+    [
+      "theme_umap_arrows",
+      2
+    ],
+    [
+      "theme_rgbw",
+      2
+    ],
+    [
+      "theme_tree",
+      2
+    ],
+    [
+      "theme_guide",
+      2
+    ]
+  ],
+  "global_top_coords": [
+    [
+      "coord_cartesian",
+      70
+    ],
+    [
+      "coord_fixed",
+      31
+    ],
+    [
+      "coord_equal",
+      18
+    ],
+    [
+      "coord_radial",
+      14
+    ],
+    [
+      "coord_flip",
+      14
+    ],
+    [
+      "coord_polar",
+      14
+    ],
+    [
+      "coord_sf",
+      7
+    ],
+    [
+      "coord_curvedpolar",
+      1
+    ],
+    [
+      "coord_axes_inside",
+      1
+    ],
+    [
+      "coord_3d",
+      1
+    ]
+  ],
+  "global_top_facets": [
+    [
+      "facet_wrap",
+      30
+    ],
+    [
+      "facet_grid",
+      12
+    ],
+    [
+      "facet_grid2",
+      4
+    ],
+    [
+      "facet_wrap2",
+      4
+    ],
+    [
+      "facet_nested",
+      3
+    ],
+    [
+      "facet_nested_wrap",
+      1
+    ]
+  ],
+  "global_palettes": [
+    [
+      "Manual Custom HEX (scale_*_manual / c('#...'))",
+      266
+    ],
+    [
+      "Continuous Gradient (gradient/gradient2/gradientn)",
+      69
+    ],
+    [
+      "RColorBrewer (RdBu/Spectral/Set/Paired...)",
+      63
+    ],
+    [
+      "MetBrewer / WesAnderson / Paletteer / Scico / Colorspace",
+      44
+    ],
+    [
+      "ggsci Journal Palettes (NPG/Lancet/JCO/AAAS/NEJM)",
+      13
+    ],
+    [
+      "Viridis Family (viridis/magma/plasma/turbo)",
+      12
+    ]
+  ],
+  "global_stat_methods": [
+    [
+      "Summary Stats (mean/median/SE/SD)",
+      45
+    ],
+    [
+      "Z-score / Log Normalization",
+      38
+    ],
+    [
+      "Multiple Testing Correction (FDR/BH/Bonf)",
+      23
+    ],
+    [
+      "stat_compare_means / ggsignif",
+      16
+    ],
+    [
+      "Wilcoxon / Mann-Whitney",
+      15
+    ],
+    [
+      "Hierarchical / K-means Clustering",
+      15
+    ],
+    [
+      "Regression / Smoothing (LM/LOESS/GAM)",
+      13
+    ],
+    [
+      "Correlation (Spearman/Pearson)",
+      11
+    ],
+    [
+      "t-test",
+      10
+    ],
+    [
+      "ANOVA / Kruskal-Wallis",
+      6
+    ],
+    [
+      "Survival / Cox PH",
+      5
+    ],
+    [
+      "PCA / PCoA / NMDS / RDA / UMAP",
+      5
+    ],
+    [
+      "Differential / Enrichment (DESeq2/GSEA/GO)",
+      4
+    ],
+    [
+      "Mantel Test / Procrustes",
+      2
+    ],
+    [
+      "ROC / AUC / DCA",
+      2
+    ]
+  ],
+  "global_journals": [
+    [
+      "Other / Unspecified",
+      210
+    ],
+    [
+      "Nature (Main)",
+      76
+    ],
+    [
+      "Nature Communications",
+      54
+    ],
+    [
+      "Cell (Main)",
+      30
+    ],
+    [
+      "Science (Main)",
+      10
+    ],
+    [
+      "Nature Medicine",
+      4
+    ],
+    [
+      "Nature Genetics",
+      3
+    ],
+    [
+      "Cancer Cell",
+      2
+    ],
+    [
+      "Science Advances",
+      2
+    ],
+    [
+      "Nature Immunology",
+      2
+    ],
+    [
+      "Nature Microbiology",
+      1
+    ],
+    [
+      "PNAS / Microbiome / Genome",
+      1
+    ],
+    [
+      "Immunity",
+      1
+    ],
+    [
+      "NEJM / Lancet / JAMA / BMJ",
+      1
+    ]
+  ],
+  "global_years": [
+    [
+      2015,
+      1
+    ],
+    [
+      2019,
+      1
+    ],
+    [
+      2020,
+      4
+    ],
+    [
+      2021,
+      3
+    ],
+    [
+      2022,
+      9
+    ],
+    [
+      2023,
+      5
+    ],
+    [
+      2024,
+      52
+    ],
+    [
+      2025,
+      66
+    ],
+    [
+      2026,
+      50
+    ]
+  ],
+  "global_top_hex": [
+    [
+      "#555555",
+      17
+    ],
+    [
+      "#333333",
+      16
+    ],
+    [
+      "#444444",
+      13
+    ],
+    [
+      "#222222",
+      12
+    ],
+    [
+      "#BDBDBD",
+      11
+    ],
+    [
+      "#777777",
+      11
+    ],
+    [
+      "#E41A1C",
+      9
+    ],
+    [
+      "#BF812D",
+      9
+    ],
+    [
+      "#35978F",
+      9
+    ],
+    [
+      "#7294D4",
+      9
+    ],
+    [
+      "#E64B35",
+      8
+    ],
+    [
+      "#00A087",
+      8
+    ],
+    [
+      "#3C5488",
+      8
+    ],
+    [
+      "#1F78B4",
+      8
+    ],
+    [
+      "#202020",
+      8
+    ],
+    [
+      "#D9D9D9",
+      8
+    ],
+    [
+      "#666666",
+      8
+    ],
+    [
+      "#D62728",
+      7
+    ],
+    [
+      "#FF7F00",
+      7
+    ],
+    [
+      "#A6CEE3",
+      7
+    ],
+    [
+      "#984EA3",
+      7
+    ],
+    [
+      "#E69F00",
+      6
+    ],
+    [
+      "#4DBBD5",
+      6
+    ],
+    [
+      "#F39B7F",
+      6
+    ],
+    [
+      "#1F77B4",
+      6
+    ],
+    [
+      "#1B9E77",
+      6
+    ],
+    [
+      "#D95F02",
+      6
+    ],
+    [
+      "#EEEEEE",
+      6
+    ],
+    [
+      "#AAAAAA",
+      6
+    ],
+    [
+      "#DDDDDD",
+      6
+    ],
+    [
+      "#E5E5E5",
+      6
+    ],
+    [
+      "#33A02C",
+      6
+    ],
+    [
+      "#E6A0C4",
+      6
+    ],
+    [
+      "#4682B4",
+      5
+    ],
+    [
+      "#0072B2",
+      5
+    ],
+    [
+      "#F28E2B",
+      5
+    ]
+  ],
+  "composite_methods": [
+    [
+      "patchwork (+ / | / / / wrap_plots)",
+      79
+    ],
+    [
+      "Facet Grid / Wrap (facet_wrap / facet_grid / ggh4x)",
+      45
+    ],
+    [
+      "cowplot (plot_grid / ggdraw / insert_xaxis)",
+      33
+    ],
+    [
+      "Marginal / Inset (ggExtra / annotation_custom / viewport)",
+      20
+    ],
+    [
+      "ComplexHeatmap concat (+ / %v% / Annotation)",
+      12
+    ],
+    [
+      "aplot (insert_left/right/top/bottom)",
+      8
+    ]
+  ]
+}
