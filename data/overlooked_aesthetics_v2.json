@@ -1,0 +1,988 @@
+{
+  "1_stroke_border_figure_ground": {
+    "shape_21_25_fillable": {
+      "total": 69,
+      "pct": 17.1,
+      "pc": 47,
+      "tjf": 22,
+      "examples": [
+        "[PlotCase] 回归方差分解热图",
+        "[PlotCase] 多元素个性化对角线热图",
+        "[PlotCase] 效应量森林图_分组比较与显著性标注"
+      ]
+    },
+    "shape_16_19_solid": {
+      "total": 12,
+      "pct": 3.0,
+      "pc": 10,
+      "tjf": 2,
+      "examples": [
+        "[PlotCase] 多元素个性化对角线热图",
+        "[PlotCase] 火山图_(基础入门)",
+        "[PlotCase] 散点图叠加多坐标轴"
+      ]
+    },
+    "explicit_stroke_param": {
+      "total": 75,
+      "pct": 18.6,
+      "pc": 53,
+      "tjf": 22,
+      "examples": [
+        "[PlotCase] 效应量森林图_分组比较与显著性标注",
+        "[PlotCase] 多组圆周共现网络图",
+        "[PlotCase] 组织差异蛋白功能富集饼图网络"
+      ]
+    },
+    "white_cell_or_bar_border": {
+      "total": 80,
+      "pct": 19.9,
+      "pc": 60,
+      "tjf": 20,
+      "examples": [
+        "[PlotCase] 回归方差分解热图",
+        "[PlotCase] corrplot绘制相关性热图",
+        "[PlotCase] 多元素个性化对角线热图"
+      ]
+    },
+    "black_stroke_outline": {
+      "total": 255,
+      "pct": 63.3,
+      "pc": 187,
+      "tjf": 68,
+      "examples": [
+        "[PlotCase] 对角线相关性热图",
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 配对连线条图"
+      ]
+    },
+    "linewidth_or_lwd_tuned": {
+      "total": 206,
+      "pct": 51.1,
+      "pc": 145,
+      "tjf": 61,
+      "examples": [
+        "[PlotCase] 对角线相关性热图",
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 配对连线条图"
+      ]
+    },
+    "shadow_or_glow_ggfx": {
+      "total": 2,
+      "pct": 0.5,
+      "pc": 1,
+      "tjf": 1,
+      "examples": [
+        "[PlotCase] ggplot2绘制月亮图",
+        "[顶刊美图社] 局部放大图 (031)"
+      ]
+    },
+    "geom_label_boxed_text": {
+      "total": 10,
+      "pct": 2.5,
+      "pc": 8,
+      "tjf": 2,
+      "examples": [
+        "[PlotCase] 实验升温细菌响应圆图",
+        "[PlotCase] 散点图叠加多坐标轴",
+        "[PlotCase] ARG丰度与环境因子相关性网络热图"
+      ]
+    },
+    "border_rect_gp": {
+      "total": 1,
+      "pct": 0.2,
+      "pc": 0,
+      "tjf": 1,
+      "examples": [
+        "[顶刊美图社] 单细胞之marker基因表达热图 (046)"
+      ]
+    },
+    "stroke_median": 0.53,
+    "stroke_iqr": [
+      0.26,
+      0.8
+    ],
+    "linewidth_median": 0.6,
+    "linewidth_iqr": [
+      0.35,
+      0.9
+    ]
+  },
+  "2_data_ordering_and_preprocessing": {
+    "explicit_factor_levels": {
+      "total": 197,
+      "pct": 48.9,
+      "pc": 130,
+      "tjf": 67,
+      "examples": [
+        "[PlotCase] 对角线相关性热图",
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 物种组成冲积图"
+      ]
+    },
+    "fct_reorder_or_reorder": {
+      "total": 12,
+      "pct": 3.0,
+      "pc": 8,
+      "tjf": 4,
+      "examples": [
+        "[PlotCase] ggplot2绘制月亮图",
+        "[PlotCase] 实验升温细菌响应圆图",
+        "[PlotCase] 条形图与直方分布图组合"
+      ]
+    },
+    "dplyr_arrange_or_order": {
+      "total": 91,
+      "pct": 22.6,
+      "pc": 61,
+      "tjf": 30,
+      "examples": [
+        "[PlotCase] 散点图叠加多组拟合曲线",
+        "[PlotCase] 物种组成冲积图",
+        "[PlotCase] 效应量森林图_分组比较与显著性标注"
+      ]
+    },
+    "hclust_or_heatmap_cluster": {
+      "total": 24,
+      "pct": 6.0,
+      "pc": 13,
+      "tjf": 11,
+      "examples": [
+        "[PlotCase] 极坐标热图添加聚类",
+        "[PlotCase] 聚类热图进阶",
+        "[PlotCase] ClusterGVis绘制基因表达与GO富集热图"
+      ]
+    },
+    "data_winsorize_clamp_squish": {
+      "total": 26,
+      "pct": 6.5,
+      "pc": 23,
+      "tjf": 3,
+      "examples": [
+        "[PlotCase] 环形嵌套柱状图",
+        "[PlotCase] 聚类热图进阶",
+        "[PlotCase] 双向富集棒棒糖图"
+      ]
+    },
+    "zscore_scale_transform": {
+      "total": 15,
+      "pct": 3.7,
+      "pc": 11,
+      "tjf": 4,
+      "examples": [
+        "[PlotCase] 极坐标热图添加聚类",
+        "[PlotCase] 效应量森林图_分组比较与显著性标注",
+        "[PlotCase] ggforce标记关键信息"
+      ]
+    },
+    "log_transform_data": {
+      "total": 31,
+      "pct": 7.7,
+      "pc": 22,
+      "tjf": 9,
+      "examples": [
+        "[PlotCase] 多层级系统发育树图",
+        "[PlotCase] 效应量森林图_分组比较与显著性标注",
+        "[PlotCase] 火山图叠加密度分布信息"
+      ]
+    },
+    "sqrt_transform": {
+      "total": 22,
+      "pct": 5.5,
+      "pc": 19,
+      "tjf": 3,
+      "examples": [
+        "[PlotCase] 柱状图添加显著性标记_(进阶版)",
+        "[PlotCase] 多组圆周共现网络图",
+        "[PlotCase] 实验升温细菌响应圆图"
+      ]
+    },
+    "top_n_or_slice_pruning": {
+      "total": 38,
+      "pct": 9.4,
+      "pc": 21,
+      "tjf": 17,
+      "examples": [
+        "[PlotCase] 多层级系统发育树图",
+        "[PlotCase] Circos个性化基因组通路热图",
+        "[PlotCase] 组织通路富集分组网络图"
+      ]
+    },
+    "lump_into_other": {
+      "total": 23,
+      "pct": 5.7,
+      "pc": 16,
+      "tjf": 7,
+      "examples": [
+        "[PlotCase] 分裂饼图",
+        "[PlotCase] 多层级系统发育树图",
+        "[PlotCase] 实验升温细菌响应圆图"
+      ]
+    },
+    "binning_cut_ntile": {
+      "total": 9,
+      "pct": 2.2,
+      "pc": 6,
+      "tjf": 3,
+      "examples": [
+        "[PlotCase] ARG丰度与环境因子相关性网络热图",
+        "[PlotCase] Mantel检验热图",
+        "[PlotCase] 分裂小提琴图"
+      ]
+    },
+    "median_pre_plot_code_ratio_pct": 39.4,
+    "mean_pre_plot_code_ratio_pct": 39.7
+  },
+  "3_perceptual_scaling_and_geometry": {
+    "scale_size_continuous_or_size": {
+      "total": 30,
+      "pct": 7.4,
+      "pc": 21,
+      "tjf": 9,
+      "examples": [
+        "[PlotCase] 对角线相关性热图",
+        "[PlotCase] 回归方差分解热图",
+        "[PlotCase] 火山图_(基础入门)"
+      ]
+    },
+    "scale_size_area_or_radius": {
+      "total": 11,
+      "pct": 2.7,
+      "pc": 10,
+      "tjf": 1,
+      "examples": [
+        "[PlotCase] 基因表达气泡热图与细胞数量堆叠条形图",
+        "[PlotCase] 组织差异蛋白功能富集饼图网络",
+        "[PlotCase] 基因表达气泡与小提琴组合图"
+      ]
+    },
+    "coord_fixed_or_equal": {
+      "total": 48,
+      "pct": 11.9,
+      "pc": 39,
+      "tjf": 9,
+      "examples": [
+        "[PlotCase] 维诺图划分子区域",
+        "[PlotCase] ggplot2绘制月亮图",
+        "[PlotCase] 多组圆周共现网络图"
+      ]
+    },
+    "coord_flip": {
+      "total": 14,
+      "pct": 3.5,
+      "pc": 5,
+      "tjf": 9,
+      "examples": [
+        "[PlotCase] 条形图与直方分布图组合",
+        "[PlotCase] 脊线关联图",
+        "[PlotCase] 折线图添加密度分布"
+      ]
+    },
+    "reverse_axis": {
+      "total": 11,
+      "pct": 2.7,
+      "pc": 7,
+      "tjf": 4,
+      "examples": [
+        "[PlotCase] 配对连线条图",
+        "[PlotCase] 功能类别双列排名连线图",
+        "[PlotCase] 曲线连边共现网络图"
+      ]
+    },
+    "log_scale_axis": {
+      "total": 4,
+      "pct": 1.0,
+      "pc": 2,
+      "tjf": 2,
+      "examples": [
+        "[PlotCase] 分面半小提琴与箱线组合图",
+        "[PlotCase] 散点图叠加边际分布",
+        "[顶刊美图社] 径向分类层级树+外圈热图 (098)"
+      ]
+    },
+    "broken_or_zoom_axis": {
+      "total": 1,
+      "pct": 0.2,
+      "pc": 0,
+      "tjf": 1,
+      "examples": [
+        "[顶刊美图社] 带有误差棒、坐标轴截断和科学计数法的堆积柱状图 (055)"
+      ]
+    },
+    "dual_sec_axis": {
+      "total": 7,
+      "pct": 1.7,
+      "pc": 7,
+      "tjf": 0,
+      "examples": [
+        "[PlotCase] 散点图叠加多坐标轴",
+        "[PlotCase] 堆积气泡图",
+        "[PlotCase] 地图嵌套子图"
+      ]
+    },
+    "position_dodge_tuned": {
+      "total": 11,
+      "pct": 2.7,
+      "pc": 9,
+      "tjf": 2,
+      "examples": [
+        "[PlotCase] 柱状图添加显著性标记_(进阶版)",
+        "[PlotCase] 柱状图添加显著性标记_基础版",
+        "[PlotCase] ggplot2组合展示误差线点图与柱状图"
+      ]
+    },
+    "explicit_bar_box_width": {
+      "total": 32,
+      "pct": 7.9,
+      "pc": 22,
+      "tjf": 10,
+      "examples": [
+        "[PlotCase] 回归方差分解热图",
+        "[PlotCase] 环形嵌套柱状图",
+        "[PlotCase] 基因表达气泡热图与细胞数量堆叠条形图"
+      ]
+    },
+    "size_range_median": [
+      1.2,
+      7.0
+    ],
+    "bar_width_median": 0.82,
+    "boxplot_width_median": 0.28,
+    "bar_width_n": 28,
+    "boxplot_width_n": 15
+  },
+  "4_micro_typography_and_formatting": {
+    "explicit_font_family": {
+      "total": 28,
+      "pct": 6.9,
+      "pc": 16,
+      "tjf": 12,
+      "examples": [
+        "[PlotCase] 正射投影地图与数量旗标",
+        "[PlotCase] 双列波纹装饰点图",
+        "[PlotCase] 桑基图与局部堆积柱状图组合"
+      ]
+    },
+    "showtext_or_extrafont": {
+      "total": 2,
+      "pct": 0.5,
+      "pc": 1,
+      "tjf": 1,
+      "examples": [
+        "[PlotCase] ggplot2绘制月亮图",
+        "[顶刊美图社] 瀑布图 (037)"
+      ]
+    },
+    "scales_percent_format": {
+      "total": 15,
+      "pct": 3.7,
+      "pc": 12,
+      "tjf": 3,
+      "examples": [
+        "[PlotCase] 物种组成冲积图",
+        "[PlotCase] 多组间配对连线图",
+        "[PlotCase] 多层注释柱状图"
+      ]
+    },
+    "scales_scientific_or_expr": {
+      "total": 40,
+      "pct": 9.9,
+      "pc": 30,
+      "tjf": 10,
+      "examples": [
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 效应量森林图_分组比较与显著性标注",
+        "[PlotCase] 散点图叠加多坐标轴"
+      ]
+    },
+    "string_wrapping": {
+      "total": 92,
+      "pct": 22.8,
+      "pc": 62,
+      "tjf": 30,
+      "examples": [
+        "[PlotCase] 对角线相关性热图",
+        "[PlotCase] 配对连线条图",
+        "[PlotCase] 多层级系统发育树图"
+      ]
+    },
+    "sprintf_or_formatC": {
+      "total": 49,
+      "pct": 12.2,
+      "pc": 39,
+      "tjf": 10,
+      "examples": [
+        "[PlotCase] ggplot2绘制月亮图",
+        "[PlotCase] 效应量森林图_分组比较与显著性标注",
+        "[PlotCase] NMDS分析图"
+      ]
+    },
+    "dynamic_text_contrast": {
+      "total": 1,
+      "pct": 0.2,
+      "pc": 1,
+      "tjf": 0,
+      "examples": [
+        "[PlotCase] 配对连线条形图_进阶版"
+      ]
+    },
+    "bold_axis_or_title": {
+      "total": 114,
+      "pct": 28.3,
+      "pc": 98,
+      "tjf": 16,
+      "examples": [
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 散点图叠加多组拟合曲线",
+        "[PlotCase] 柱状图添加显著性标记_(进阶版)"
+      ]
+    },
+    "black_axis_text_override": {
+      "total": 141,
+      "pct": 35.0,
+      "pc": 108,
+      "tjf": 33,
+      "examples": [
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 配对连线条图",
+        "[PlotCase] 散点图叠加多组拟合曲线"
+      ]
+    },
+    "top_font_families": [
+      [
+        "sans",
+        30
+      ],
+      [
+        "Arial",
+        15
+      ],
+      [
+        "Times",
+        4
+      ],
+      [
+        "serif",
+        3
+      ],
+      [
+        "Helvetica",
+        3
+      ],
+      [
+        "binomial",
+        2
+      ],
+      [
+        "sans-serif",
+        2
+      ]
+    ],
+    "median_sizes": {
+      "base_size_pt": 14.0,
+      "axis_text_pt": 10.0,
+      "axis_title_pt": 12.0,
+      "geom_text_mm": 3.0
+    }
+  },
+  "5_spacing_ticks_zebra_framing": {
+    "inward_ticks_negative_length": {
+      "total": 1,
+      "pct": 0.2,
+      "pc": 1,
+      "tjf": 0,
+      "examples": [
+        "[PlotCase] ggplot2绘制连续型热图"
+      ]
+    },
+    "custom_ticks_length": {
+      "total": 19,
+      "pct": 4.7,
+      "pc": 10,
+      "tjf": 9,
+      "examples": [
+        "[PlotCase] ggplot2绘制连续型热图",
+        "[PlotCase] 多层注释柱状图进阶版",
+        "[PlotCase] ggplot2绘制小清新版箭头图"
+      ]
+    },
+    "plot_margin_tuned": {
+      "total": 166,
+      "pct": 41.2,
+      "pc": 138,
+      "tjf": 28,
+      "examples": [
+        "[PlotCase] 对角线相关性热图",
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 极坐标热图添加聚类"
+      ]
+    },
+    "panel_spacing_tuned": {
+      "total": 24,
+      "pct": 6.0,
+      "pc": 20,
+      "tjf": 4,
+      "examples": [
+        "[PlotCase] 多组间配对连线图",
+        "[PlotCase] 堆积气泡图",
+        "[PlotCase] 分面桑基图"
+      ]
+    },
+    "heatmap_row_col_gap": {
+      "total": 23,
+      "pct": 5.7,
+      "pc": 17,
+      "tjf": 6,
+      "examples": [
+        "[PlotCase] 聚类热图进阶",
+        "[PlotCase] circlize绘制融合基因图",
+        "[PlotCase] Circos个性化基因组通路热图"
+      ]
+    },
+    "zebra_or_shaded_rect_bands": {
+      "total": 42,
+      "pct": 10.4,
+      "pc": 36,
+      "tjf": 6,
+      "examples": [
+        "[PlotCase] 配对连线条图",
+        "[PlotCase] 效应量森林图_分组比较与显著性标注",
+        "[PlotCase] 组织特异蛋白衰老变化环形关联图"
+      ]
+    },
+    "colored_facet_strips": {
+      "total": 13,
+      "pct": 3.2,
+      "pc": 11,
+      "tjf": 2,
+      "examples": [
+        "[PlotCase] 堆积气泡图",
+        "[PlotCase] 分面桑基图",
+        "[PlotCase] 地图嵌套子图"
+      ]
+    },
+    "strip_background_blank": {
+      "total": 27,
+      "pct": 6.7,
+      "pc": 16,
+      "tjf": 11,
+      "examples": [
+        "[PlotCase] 多组间配对连线图",
+        "[PlotCase] 堆砌流动面积图",
+        "[PlotCase] dihXY小鼠肝细胞基因表达分组柱状图"
+      ]
+    },
+    "panel_border_frame": {
+      "total": 33,
+      "pct": 8.2,
+      "pc": 23,
+      "tjf": 10,
+      "examples": [
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 基因表达气泡热图与细胞数量堆叠条形图",
+        "[PlotCase] 分阶段冲积图"
+      ]
+    }
+  },
+  "6_curve_geometry_and_glyphs": {
+    "curved_connectors_or_edges": {
+      "total": 35,
+      "pct": 8.7,
+      "pc": 28,
+      "tjf": 7,
+      "examples": [
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 物种组成冲积图",
+        "[PlotCase] 分阶段冲积图"
+      ]
+    },
+    "smooth_trend_loess_or_lm": {
+      "total": 5,
+      "pct": 1.2,
+      "pc": 4,
+      "tjf": 1,
+      "examples": [
+        "[PlotCase] 散点图叠加多组拟合曲线",
+        "[PlotCase] 散点图叠加拟合曲线_(基础入门)",
+        "[PlotCase] 散点图叠加边际分布"
+      ]
+    },
+    "mirror_bidirectional_axis": {
+      "total": 14,
+      "pct": 3.5,
+      "pc": 9,
+      "tjf": 5,
+      "examples": [
+        "[PlotCase] 双列波纹装饰点图",
+        "[PlotCase] 多元素分组气泡图",
+        "[PlotCase] 肺癌演化临床时间线"
+      ]
+    },
+    "half_or_asymmetric_geoms": {
+      "total": 7,
+      "pct": 1.7,
+      "pc": 5,
+      "tjf": 2,
+      "examples": [
+        "[PlotCase] 分裂小提琴图",
+        "[PlotCase] 配对连线半小提琴图",
+        "[PlotCase] 贝叶斯线性混合效应模型图"
+      ]
+    },
+    "bio_semantic_glyphs": {
+      "total": 60,
+      "pct": 14.9,
+      "pc": 58,
+      "tjf": 2,
+      "examples": [
+        "[PlotCase] 散点图叠加多组拟合曲线",
+        "[PlotCase] 分裂饼图",
+        "[PlotCase] ggplot2绘制月亮图"
+      ]
+    },
+    "rounded_corners_or_tiles": {
+      "total": 0,
+      "pct": 0.0,
+      "pc": 0,
+      "tjf": 0,
+      "examples": []
+    }
+  },
+  "7_uncertainty_and_statistics": {
+    "ribbon_confidence_band": {
+      "total": 1,
+      "pct": 0.2,
+      "pc": 1,
+      "tjf": 0,
+      "examples": [
+        "[PlotCase] 单细胞核纤层镜像信号轨道"
+      ]
+    },
+    "errorbar_capped": {
+      "total": 1,
+      "pct": 0.2,
+      "pc": 1,
+      "tjf": 0,
+      "examples": [
+        "[PlotCase] ggplot2绘制误差线点图"
+      ]
+    },
+    "errorbar_capless_or_linerange": {
+      "total": 2,
+      "pct": 0.5,
+      "pc": 2,
+      "tjf": 0,
+      "examples": [
+        "[PlotCase] ggplot2绘制误差线点图",
+        "[PlotCase] 多指标基线图"
+      ]
+    },
+    "stat_ellipse_ci": {
+      "total": 4,
+      "pct": 1.0,
+      "pc": 3,
+      "tjf": 1,
+      "examples": [
+        "[PlotCase] PCA散点图",
+        "[PlotCase] PCOA分析图",
+        "[PlotCase] PCoA分析进阶图"
+      ]
+    },
+    "notched_boxplot": {
+      "total": 0,
+      "pct": 0.0,
+      "pc": 0,
+      "tjf": 0,
+      "examples": []
+    },
+    "km_conf_int": {
+      "total": 0,
+      "pct": 0.0,
+      "pc": 0,
+      "tjf": 0,
+      "examples": []
+    },
+    "significance_stars": {
+      "total": 49,
+      "pct": 12.2,
+      "pc": 41,
+      "tjf": 8,
+      "examples": [
+        "[PlotCase] 回归方差分解热图",
+        "[PlotCase] 柱状图添加显著性标记_(进阶版)",
+        "[PlotCase] 效应量森林图_分组比较与显著性标注"
+      ]
+    },
+    "exact_numeric_pvalue": {
+      "total": 31,
+      "pct": 7.7,
+      "pc": 24,
+      "tjf": 7,
+      "examples": [
+        "[PlotCase] 柱状图添加显著性标记_(进阶版)",
+        "[PlotCase] 柱状图添加显著性标记_基础版",
+        "[PlotCase] ggplot2绘制人物剪影小提琴图"
+      ]
+    },
+    "compact_letter_display_cld": {
+      "total": 5,
+      "pct": 1.2,
+      "pc": 5,
+      "tjf": 0,
+      "examples": [
+        "[PlotCase] ggplot2绘制人物剪影小提琴图",
+        "[PlotCase] 多指标分组环形柱状图",
+        "[PlotCase] 方差分析箱线图_进阶版"
+      ]
+    },
+    "corr_r_or_r2_annotation": {
+      "total": 14,
+      "pct": 3.5,
+      "pc": 10,
+      "tjf": 4,
+      "examples": [
+        "[PlotCase] 对角线相关性热图",
+        "[PlotCase] ARG丰度与环境因子相关性网络热图",
+        "[PlotCase] 散点图叠加拟合曲线_(基础入门)"
+      ]
+    }
+  },
+  "8_direct_labeling_and_legends": {
+    "legend_suppressed_direct_label": {
+      "total": 103,
+      "pct": 25.6,
+      "pc": 69,
+      "tjf": 34,
+      "examples": [
+        "[PlotCase] 配对连线条图",
+        "[PlotCase] ggplot2绘制月亮图",
+        "[PlotCase] 效应量森林图_分组比较与显著性标注"
+      ]
+    },
+    "legend_inside_canvas": {
+      "total": 32,
+      "pct": 7.9,
+      "pc": 19,
+      "tjf": 13,
+      "examples": [
+        "[PlotCase] 柱状图添加显著性标记_(进阶版)",
+        "[PlotCase] 极坐标热图添加聚类",
+        "[PlotCase] 火山图叠加密度分布信息"
+      ]
+    },
+    "override_aes_legend_polish": {
+      "total": 57,
+      "pct": 14.1,
+      "pc": 44,
+      "tjf": 13,
+      "examples": [
+        "[PlotCase] 分裂饼图",
+        "[PlotCase] 维诺图划分子区域",
+        "[PlotCase] 多组圆周共现网络图"
+      ]
+    },
+    "guide_colorbar_tuned": {
+      "total": 8,
+      "pct": 2.0,
+      "pc": 7,
+      "tjf": 1,
+      "examples": [
+        "[PlotCase] 多层环形轨道富集分析图",
+        "[PlotCase] 桑基图联动气泡图",
+        "[PlotCase] 环形哑铃通路图"
+      ]
+    },
+    "guide_legend_grid_nrow_ncol": {
+      "total": 34,
+      "pct": 8.4,
+      "pc": 19,
+      "tjf": 15,
+      "examples": [
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 多组圆周共现网络图",
+        "[PlotCase] 组织特异蛋白衰老变化环形关联图"
+      ]
+    },
+    "legend_key_size_tuned": {
+      "total": 91,
+      "pct": 22.6,
+      "pc": 71,
+      "tjf": 20,
+      "examples": [
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 散点图叠加多组拟合曲线",
+        "[PlotCase] 物种组成冲积图"
+      ]
+    },
+    "legend_title_removed": {
+      "total": 65,
+      "pct": 16.1,
+      "pc": 56,
+      "tjf": 9,
+      "examples": [
+        "[PlotCase] CAR-T细胞扩增冲积图",
+        "[PlotCase] 散点图叠加多组拟合曲线",
+        "[PlotCase] 物种组成冲积图"
+      ]
+    }
+  },
+  "9_cvd_grayscale_and_harmony": {
+    "multi_color_palettes_tested": 227,
+    "deuteranopia_collapse_dE_lt_10": {
+      "count": 39,
+      "pct": 17.2
+    },
+    "deuteranopia_collapse_dE_lt_15": {
+      "count": 67,
+      "pct": 29.5
+    },
+    "protanopia_collapse_dE_lt_10": {
+      "count": 37,
+      "pct": 16.3
+    },
+    "grayscale_luminance_collapse": {
+      "count": 129,
+      "pct": 56.8
+    },
+    "redundant_dual_encoding_scripts": {
+      "count": 13,
+      "pct": 3.2
+    },
+    "two_color_hue_angle_median_deg": 142.5,
+    "two_color_harmony_distribution": {
+      "Contrast-Mid (45°-100°)": 7,
+      "Complementary (145°-180°)": 24,
+      "Triadic / Split (100°-145°)": 15,
+      "Analogous (<45°)": 4
+    }
+  },
+  "10_pixel_spatial_balance_and_60_30_10": {
+    "clean_white_bg_images_measured": 295,
+    "visual_center_x_median": 0.488,
+    "visual_center_y_median": 0.494,
+    "abs_center_x_dev_median_pct": 2.7,
+    "abs_center_y_dev_median_pct": 2.6,
+    "quadrant_ink_share_pct": {
+      "TL": 25.9,
+      "TR": 24.2,
+      "BL": 25.4,
+      "BR": 23.6
+    },
+    "outer_6pct_margin_whitespace_median": 91.7,
+    "chroma_hierarchy_median_pct": {
+      "neutral_canvas_and_ink": 88.9,
+      "mid_chroma_data_sat_12_55": 8.1,
+      "high_chroma_accent_sat_gt_55": 1.6
+    },
+    "edge_complexity_iqr": [
+      5.5,
+      7.01,
+      9.07
+    ]
+  },
+  "11_data_architecture_coupling": {
+    "tjf_templates_with_multi_data_files": {
+      "count": 36,
+      "pct": 33.0
+    },
+    "tjf_data_files_median": 1.0,
+    "tjf_data_files_max": 5,
+    "tjf_data_file_extensions": [
+      [
+        ".rproj', 'size': 218, 'exists': true}",
+        9
+      ],
+      [
+        ".csv', 'size': 1701678, 'exists': true}",
+        5
+      ],
+      [
+        ".csv', 'size': 3132055, 'exists': true}",
+        2
+      ],
+      [
+        ".csv', 'size': 12772, 'exists': true}",
+        2
+      ],
+      [
+        ".csv', 'size': 3608, 'exists': true}",
+        2
+      ],
+      [
+        ".csv', 'size': 930, 'exists': true}",
+        2
+      ],
+      [
+        ".csv', 'size': 959, 'exists': true}",
+        2
+      ],
+      [
+        ".csv', 'size': 5312, 'exists': true}",
+        2
+      ],
+      [
+        ".xlsx', 'size': 28072, 'exists': true}",
+        1
+      ],
+      [
+        ".xlsx', 'size': 322609, 'exists': true}",
+        1
+      ],
+      [
+        ".xlsx', 'size': 144626, 'exists': true}",
+        1
+      ],
+      [
+        ".gmt', 'size': 1326, 'exists': true}",
+        1
+      ]
+    ],
+    "scripts_doing_table_joins": {
+      "count": 127,
+      "pct": 31.5
+    },
+    "scripts_doing_wide_long_reshape": {
+      "count": 103,
+      "pct": 25.6
+    }
+  },
+  "12_physical_export_and_print_readiness": {
+    "ggsave_used": {
+      "total": 88,
+      "pct": 21.8,
+      "pc": 6,
+      "tjf": 82
+    },
+    "pdf_device_used": {
+      "total": 27,
+      "pct": 6.7,
+      "pc": 2,
+      "tjf": 25
+    },
+    "cairo_or_svg_or_ragg": {
+      "total": 31,
+      "pct": 7.7,
+      "pc": 6,
+      "tjf": 25
+    },
+    "explicit_dpi_300_plus": {
+      "total": 12,
+      "pct": 3.0,
+      "pc": 3,
+      "tjf": 9
+    },
+    "explicit_mm_or_cm_units": {
+      "total": 3,
+      "pct": 0.7,
+      "pc": 3,
+      "tjf": 0
+    },
+    "export_dims_measured": 167,
+    "export_width_in_median": 8.0,
+    "export_height_in_median": 6.0,
+    "export_width_iqr_in": [
+      6.0,
+      10.0
+    ],
+    "oversized_canvas_gt_8in_pct": 43.1
+  }
+}

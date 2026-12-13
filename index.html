@@ -398,19 +398,20 @@
     <a class="brand" href="#top"><span class="brand-dot"></span><span>生物医药科学作图全景解码 · PlotCase × 顶刊美图社</span></a>
     <div class="nav-links">
       <a href="#overview">全景概览</a>
-      <a href="#taxonomy">一、代码分类体系</a>
-      <a href="#aesthetics">二、美学与配色物理学</a>
-      <a href="#methodology">三、分析与选型考究</a>
+      <a href="#taxonomy">一、代码分类</a>
+      <a href="#aesthetics">二、美学物理</a>
+      <a href="#methodology">三、选型考究</a>
+      <a href="#v2-aesthetics">四、v2.0 进阶定律</a>
       <a href="#code-lab">代码解剖室</a>
-      <a href="#gallery">60幅实景图鉴</a>
+      <a href="#gallery">60幅图鉴</a>
     </div>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="container">
-    <div class="eyebrow">Biomedical Scientific Visualization Meta-Analysis · N = 397 Scripts + 288 Pixel-Measured Figures</div>
-    <h1>从代码到视觉文法：PlotCase 与顶刊美图社 397 例生物医药科研作图深度解剖</h1>
+    <div class="eyebrow">Biomedical Scientific Visualization Meta-Analysis v2.0 · N = 403 Scripts + 295 Pixel-Measured Figures + 227 CVD-Audited Palettes</div>
+    <h1>从代码到视觉文法：PlotCase 与顶刊美图社生物医药科研作图深度解剖（v2.0 增补版）</h1>
     <p class="hero-sub">
       面向生物医药科学作图师的系统性实证研究。本报告直接基于 <strong>PlotCase（288 个独立绘图案例 + 6 套全流程论文专题）</strong> 与 <strong>顶刊美图社（全部 109 期顶刊复刻模板）</strong> 的原始 R 源码、数据元信息与渲染实图，通过<strong>抽象语法/图层逆向解析</strong>与<strong>像素级色彩空间测量</strong>，全面揭示顶刊级科研图形的 12 大内在分类范式、色彩与留白美学法则，以及作者在统计分析与视觉编码选型上的深层考究。
     </p>
@@ -816,6 +817,131 @@
             </tr>
           </tbody>
         </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3.5 / V2.0: 12 NEW EMPIRICAL AESTHETIC LAWS & CNS AUDIT -->
+<section id="v2-aesthetics" style="background:linear-gradient(180deg,#F8FAFD 0%,#FFFFFF 100%);border-top:1px solid #E2E8F0;border-bottom:1px solid #E2E8F0;">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">04 · BioVis v2.0 Deep Gap-Mining (N = 403 Scripts · 295 Clean Images · 227 Palettes)</div>
+        <h2 class="sec-title">v2.0 深度增补：12 项此前未系统覆盖的顶刊美学定律与 CNS 出版盲区审计</h2>
+        <p class="sec-desc">在首轮 12 分类与基础配色物理学之上，我们对全部 <strong>403 份完整源码</strong>、<strong>157 份真实数据文件</strong>、<strong>295 张纯白底渲染图</strong> 及 <strong>227 套多色离散调色板</strong> 执行了二次深度实证挖掘——提炼出语料库中暗藏的 <strong>7 大隐性高级美学技法</strong>，同时反向暴露出两套软件共同忽视的 <strong>5 大 CNS 投稿结构性短板</strong>。</p>
+      </div>
+    </div>
+
+    <div class="kpi-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:24px;">
+      <div class="kpi-card" style="--kpi-c:#1772B4">
+        <div class="kpi-val">39.4%</div>
+        <div class="kpi-lbl">画前数据美学代码占比</div>
+        <div class="kpi-sub">48.9% 显式锁排序 · 31.5% 多表关联 · 6.5% 离群值截断</div>
+      </div>
+      <div class="kpi-card" style="--kpi-c:#0EA079">
+        <div class="kpi-val">89 · 8 · 2</div>
+        <div class="kpi-lbl">科研版像素色度金字塔 (%)</div>
+        <div class="kpi-sub">中性基底 88.9% · 中低饱和 8.1% · 高饱和焦点仅 1.6%</div>
+      </div>
+      <div class="kpi-card" style="--kpi-c:#DE1C31">
+        <div class="kpi-val">17.2% / 56.8%</div>
+        <div class="kpi-lbl">色盲塌陷 / 黑白灰度失效</div>
+        <div class="kpi-sub">227 套离散调色板 Machado 2009 模拟 · 双编码仅 3.2%</div>
+      </div>
+      <div class="kpi-card" style="--kpi-c:#BF812D">
+        <div class="kpi-val">43.1%</div>
+        <div class="kpi-lbl">超宽画布 (&gt;8 in) 缩印隐患</div>
+        <div class="kpi-sub">导出宽中位数 8.0 in · 仅 0.7% 用 mm/cm 物理单位</div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:22px;">
+      <div class="card">
+        <div class="card-title">一、语料库暗藏的 7 大隐性顶刊高级技法检出率（N = 403）</div>
+        <div class="card-sub">轮廓线力学、画前排序、外圈呼吸边界、纯黑轴字、去图例化与 Z-order 聚焦</div>
+        <div style="display:flex;flex-direction:column;gap:9px;margin-top:12px;font-size:12.5px;">
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>纯黑结构描边</b>（坐标轴 / 盒须 / 节点轮廓）</span><strong>63.3% (255)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:63.3%;height:100%;background:linear-gradient(90deg,#1772B4,#4DBBD5);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>线宽梯度精调</b>（<code>linewidth/lwd</code> 中位数 0.60）</span><strong>51.1% (206)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:51.1%;height:100%;background:linear-gradient(90deg,#1772B4,#4DBBD5);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>显式数据排序锁序</b>（<code>factor(levels=)</code> 消除字母乱序）</span><strong>48.9% (197)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:48.9%;height:100%;background:linear-gradient(90deg,#0EA079,#68C49D);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>外圈呼吸边界微调</b>（<code>plot.margin</code> · 外圈 6% 留白 91.7%）</span><strong>41.2% (166)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:41.2%;height:100%;background:linear-gradient(90deg,#0EA079,#68C49D);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>纯黑刻度字覆写</b>（拒绝默认 grey30 发灰印刷感）</span><strong>35.0% (141)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:35.0%;height:100%;background:linear-gradient(90deg,#3C5488,#8491B4);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>去图例直标思维</b>（<code>legend.position="none"</code> 消除跳视）</span><strong>25.6% (103)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:25.6%;height:100%;background:linear-gradient(90deg,#3C5488,#8491B4);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>超长通路/物种名折叠</b>（<code>str_wrap</code> / <code>
+</code> 保主图区宽度）</span><strong>22.8% (92)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:22.8%;height:100%;background:linear-gradient(90deg,#BF812D,#E59F24);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>瓷砖白边留缝效应</b>（热图/堆叠柱 <code>color="white"</code>）</span><strong>19.9% (80)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:19.9%;height:100%;background:linear-gradient(90deg,#BF812D,#E59F24);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>可填描边点 <code>shape=21–25</code></b>（实心点仅 3.0%，差距近 6 倍）</span><strong>17.1% (69)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:17.1%;height:100%;background:linear-gradient(90deg,#C84B31,#F39B7F);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>图例清晰度救命开关</b>（<code>guide_legend(override.aes=...)</code>）</span><strong>14.1% (57)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:14.1%;height:100%;background:linear-gradient(90deg,#C84B31,#F39B7F);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>Z-order 同类双层叠绘 &amp; 等比锁定</b>（<code>coord_fixed()</code>）</span><strong>11.9% (48)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:11.9%;height:100%;background:linear-gradient(90deg,#4D3F72,#895280);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>斑马底纹横向眼球导轨</b>（<code>geom_rect</code> 浅灰交替带）</span><strong>10.4% (42)</strong></div><div style="height:8px;background:#EEF2F7;border-radius:99px;"><div style="width:10.4%;height:100%;background:linear-gradient(90deg,#4D3F72,#895280);border-radius:99px;"></div></div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">二、双软件共同盲区：CNS 投稿 5 大结构性美学短板批判审计</div>
+        <div class="card-sub">直接运行 Machado 2009 色盲/灰度仿真与 167 处导出物理尺寸审计的真实暴露率</div>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px;font-size:12.5px;">
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>动态黑白文字对比度空白</b>（仅 1/403 随底色深浅自动切白/黑字）</span><strong style="color:#B30437;">99.8% 缺失</strong></div><div style="height:9px;background:#FDECEC;border-radius:99px;"><div style="width:99.8%;height:100%;background:linear-gradient(90deg,#B30437,#DE1C31);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>未按期刊物理毫米定画布</b>（仅 3/403 声明 <code>units="mm"/"cm"</code>）</span><strong style="color:#B30437;">99.3% 缺失</strong></div><div style="height:9px;background:#FDECEC;border-radius:99px;"><div style="width:99.3%;height:100%;background:linear-gradient(90deg,#B30437,#E64B35);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>缺乏颜色+线型/形状冗余双编码</b>（仅 13/403 做无障碍双保险）</span><strong style="color:#C84B31;">96.8% 缺失</strong></div><div style="height:9px;background:#FEF2ED;border-radius:99px;"><div style="width:96.8%;height:100%;background:linear-gradient(90deg,#C84B31,#E59F24);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>黑白灰度印刷亮度塌陷</b>（129/227 套配色存在 ΔL &lt; 0.06 色对）</span><strong style="color:#C84B31;">56.8% 风险</strong></div><div style="height:9px;background:#FEF2ED;border-radius:99px;"><div style="width:56.8%;height:100%;background:linear-gradient(90deg,#C84B31,#E59F24);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>超宽画布 (&gt; 8 in) 缩印字体灾难</b>（72/167 导出宽度 &gt; 8 英寸）</span><strong style="color:#BF812D;">43.1% 风险</strong></div><div style="height:9px;background:#FDF8EC;border-radius:99px;"><div style="width:43.1%;height:100%;background:linear-gradient(90deg,#BF812D,#E59F24);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>红绿色盲辨识受损（Deuteranopia）</b>（ΔE&lt;15 占 29.5% · 严重 ΔE&lt;10 占 17.2%）</span><strong style="color:#B30437;">29.5% / 17.2%</strong></div><div style="height:9px;background:#FDECEC;border-radius:99px;"><div style="width:29.5%;height:100%;background:linear-gradient(90deg,#B30437,#F39B7F);border-radius:99px;"></div></div></div>
+          <div><div style="display:flex;justify-content:space-between;margin-bottom:3px;"><span><b>气泡线性半径面积错觉</b>（<code>scale_size</code> 7.4% vs 面积守恒 <code>scale_size_area</code> 2.7%）</span><strong style="color:#4D3F72;">2.7× 失真偏倚</strong></div><div style="height:9px;background:#F3F0FA;border-radius:99px;"><div style="width:73%;height:100%;background:linear-gradient(90deg,#4D3F72,#895280);border-radius:99px;"></div></div></div>
+        </div>
+        <div style="margin-top:14px;padding:10px 12px;background:#FFF7F5;border-left:3px solid #C84B31;border-radius:6px;font-size:12px;color:#334155;line-height:1.6;">
+          <strong>关键启示：</strong>若按常见模板习惯在 <code>12 in</code> 大画布上设 <code>10 pt</code> 字体，缩印进 <em>Nature</em> <code>89 mm</code> 单栏后字号会萎缩至不可读的 <strong>2.9 pt</strong>。正确工程路径是从第一行代码即按目标期刊物理毫米宽度定画布、执行 1:1 绝对字号（6–8 pt）并用 <code>cairo_pdf</code> 矢量输出。
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:22px;">
+      <div class="card">
+        <div class="card-title">三、295 张纯净渲染图的像素空间物理常数</div>
+        <div class="card-sub">首次定量测量顶刊“第一眼看着舒服”的构图力学规律</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px;font-size:12.5px;">
+          <div style="padding:12px;background:#F8FAFC;border-radius:8px;border:1px solid #E2E8F0;">
+            <div style="font-size:11px;font-weight:700;color:#1772B4;letter-spacing:.04em;">VISUAL CENTER OF MASS</div>
+            <div style="font-size:20px;font-weight:800;margin:4px 0;color:#0F172A;">(0.488, 0.494)</div>
+            <div style="color:#475569;line-height:1.5;">水平/垂直重心偏离画面几何中心中位数仅 <strong>2.7% / 2.6%</strong>；四象限墨水极均衡（左上 25.9%、左下 25.4%、右上 24.2%、右下 23.6%）。</div>
+          </div>
+          <div style="padding:12px;background:#F8FAFC;border-radius:8px;border:1px solid #E2E8F0;">
+            <div style="font-size:11px;font-weight:700;color:#0EA079;letter-spacing:.04em;">OUTER 6% BREATHING FRAME</div>
+            <div style="font-size:20px;font-weight:800;margin:4px 0;color:#0F172A;">91.7% 纯白</div>
+            <div style="color:#475569;line-height:1.5;">画面最外圈 6% 边带纯白占比中位数高达 91.7%，对应代码中 41.2% 显式精调 <code>plot.margin</code>，严禁标签贴死画布边缘。</div>
+          </div>
+          <div style="padding:12px;background:#F8FAFC;border-radius:8px;border:1px solid #E2E8F0;">
+            <div style="font-size:11px;font-weight:700;color:#C84B31;letter-spacing:.04em;">TWO-GROUP HUE HARMONY</div>
+            <div style="font-size:20px;font-weight:800;margin:4px 0;color:#0F172A;">142.5° 夹角</div>
+            <div style="color:#475569;line-height:1.5;">78% 双组对比图采用 100°–180° 互补或分裂互补色（如钢青 <code>#3B7EA1</code> × 陶红 <code>#C84B31</code>），仅 8% 使用邻近色。</div>
+          </div>
+          <div style="padding:12px;background:#F8FAFC;border-radius:8px;border:1px solid #E2E8F0;">
+            <div style="font-size:11px;font-weight:700;color:#4D3F72;letter-spacing:.04em;">TYPOGRAPHY &amp; PROPORTION</div>
+            <div style="font-size:20px;font-weight:800;margin:4px 0;color:#0F172A;">1.2× 字号阶梯</div>
+            <div style="color:#475569;line-height:1.5;">图内标注 <code>3.0 mm</code> → 轴刻度 <code>10 pt</code> → 轴标题 <code>12 pt</code>；独立柱宽 <code>0.82</code> vs 嵌套箱线收腰 <code>0.28</code>（1:3 比例）；气泡 <code>[1.2, 7.0]</code>。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">四、CNS 国际顶刊物理列宽与 1:1 排印规范速查表</div>
+        <div class="card-sub">源自 <code>biovis-design-system v2.0</code>（<code>05-accessibility-and-print-production.md</code>）</div>
+        <div class="table-wrap" style="margin-top:10px;">
+          <table>
+            <thead>
+              <tr><th>期刊体系</th><th>单栏宽</th><th>1.5 栏</th><th>双栏全宽</th><th>终稿字号</th><th>子图编号</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Nature / 子刊</strong></td><td><strong>89 mm</strong></td><td>120 mm</td><td><strong>183 mm</strong></td><td>5–7 pt Arial</td><td>小写粗体 <strong>a b c</strong></td></tr>
+              <tr><td><strong>Science 家族</strong></td><td><strong>55 mm</strong></td><td>120 mm</td><td><strong>183 mm</strong></td><td>6–8 pt Helv.</td><td>大写粗体 <strong>A B C</strong></td></tr>
+              <tr><td><strong>Cell Press</strong></td><td><strong>85 mm</strong></td><td>114 mm</td><td><strong>174 mm</strong></td><td>6–8 pt Arial</td><td>大写粗体 <strong>A B C</strong></td></tr>
+              <tr><td><strong>Lancet / NEJM</strong></td><td><strong>85 mm</strong></td><td>120 mm</td><td><strong>175 mm</strong></td><td>7–8 pt Sans</td><td>大写粗体 <strong>A B C</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="margin-top:12px;padding:10px 12px;background:#F1F5F9;border-radius:6px;font-size:12px;color:#1E293B;line-height:1.55;">
+          <strong>自动化质检闭环（v2.0 升级）：</strong>上述 12 项美学定律已全部工程化沉淀至 <code>biovis-design-system v2.0.0</code>（10 条顶刊硬原则 + 5 份参考手册 + 零依赖 <code>audit_r_code.py</code> / <code>audit_figure_pixels.py</code>），自动拦截色盲塌陷、灰度融合、缺失 <code>override.aes</code>、超宽画布、外圈裁切与视觉重心失衡。
+        </div>
       </div>
     </div>
   </div>
